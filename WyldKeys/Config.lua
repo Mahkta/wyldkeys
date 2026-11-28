@@ -366,6 +366,9 @@ ns.Config = {
       -- Bars without keys (shared slots in Layout.lua)
       ["Click 1"] = COAT,
       ["Click 2"] = "Blessing of Kings", -- 20
+      ["Click 3"] = "Turn Undead",    -- clicked in a pinch; gets a key if used more
+      ["Bar 5 7"] = "Seal of Light",  -- 30; clicked in a pinch
+      ["Bar 5 8"] = "Blessing of Sacrifice", -- 46; clicked in a pinch
       ["Bar 4 1"] = "Blacksmithing",
       ["Bar 4 2"] = First("Smelting", "Mining"),
       ["Bar 4 4"] = "Find Minerals",

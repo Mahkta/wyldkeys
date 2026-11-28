@@ -78,6 +78,7 @@
 |cff66ccffWyldKeys:|r   Action Bar 3, Shift+Space: Divine Protection
 |cff66ccffWyldKeys:|r   Action Bar 3, Click 1: macro WK Coat
 |cff66ccffWyldKeys:|r   Action Bar 3, Click 2: Blessing of Kings
+|cff66ccffWyldKeys:|r   Action Bar 3, Click 3: Turn Undead
 |cff66ccffWyldKeys:|r   Action Bar 4, button 1: Blacksmithing
 |cff66ccffWyldKeys:|r   Action Bar 4, button 2: Smelting or Mining
 |cff66ccffWyldKeys:|r   Action Bar 4, button 4: Find Minerals
@@ -94,6 +95,8 @@
 |cff66ccffWyldKeys:|r   Action Bar 5, button 4: best Scroll of Strength in your bags (none found)
 |cff66ccffWyldKeys:|r   Action Bar 5, button 5: best buff food in your bags (none found)
 |cff66ccffWyldKeys:|r   Action Bar 5, button 6: best Anti-Venom in your bags (none found)
+|cff66ccffWyldKeys:|r   Action Bar 5, button 7: Seal of Light
+|cff66ccffWyldKeys:|r   Action Bar 5, button 8: Blessing of Sacrifice
 |cff66ccffWyldKeys:|r Bindings will be saved for every character that uses account-wide bindings.
 |cff66ccffWyldKeys:|r This game version has no profession book functions.
 |cff66ccffWyldKeys:|r No profession abilities found in the profession book.
@@ -110,7 +113,7 @@
 |cff66ccffWyldKeys:|r Macro WK Preview created.
 [mock] CreateMacro WK Reload per=true
 |cff66ccffWyldKeys:|r Macro WK Reload created.
-|cff66ccffWyldKeys:|r Abilities placed: 23 of 49.
+|cff66ccffWyldKeys:|r Abilities placed: 23 of 52.
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Flash of Light (Main bar, 5)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Consecration (Main bar, R)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Exorcism (Main bar, T)
@@ -126,9 +129,12 @@
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Redemption (Action Bar 3, Ctrl+5)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r best bandage in your bags (none found) (Action Bar 3, Ctrl+Q)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Blessing of Kings (Action Bar 3, Click 2)
+|cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Turn Undead (Action Bar 3, Click 3)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Blacksmithing (Action Bar 4, button 1)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Smelting or Mining (Action Bar 4, button 2)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Find Minerals (Action Bar 4, button 4)
+|cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Seal of Light (Action Bar 5, button 7)
+|cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Blessing of Sacrifice (Action Bar 5, button 8)
 |cff66ccffWyldKeys:|r Not learned or none in the bags, so those buttons are left as they were: Cooking, First Aid, Fishing, Strength elixir, guardian elixir, Scroll of Strength, buff food, Anti-Venom.
 ---- preview again
 |cff66ccffWyldKeys:|r Preview. Nothing is changed.
@@ -207,6 +213,7 @@
 |cff66ccffWyldKeys:|r   Action Bar 3, Shift+Space: Divine Protection
 |cff66ccffWyldKeys:|r   Action Bar 3, Click 1: macro WK Coat
 |cff66ccffWyldKeys:|r   Action Bar 3, Click 2: Blessing of Kings
+|cff66ccffWyldKeys:|r   Action Bar 3, Click 3: Turn Undead
 |cff66ccffWyldKeys:|r   Action Bar 4, button 1: Blacksmithing
 |cff66ccffWyldKeys:|r   Action Bar 4, button 2: Smelting or Mining
 |cff66ccffWyldKeys:|r   Action Bar 4, button 4: Find Minerals
@@ -223,6 +230,8 @@
 |cff66ccffWyldKeys:|r   Action Bar 5, button 4: best Scroll of Strength in your bags (none found)
 |cff66ccffWyldKeys:|r   Action Bar 5, button 5: best buff food in your bags (none found)
 |cff66ccffWyldKeys:|r   Action Bar 5, button 6: best Anti-Venom in your bags (none found)
+|cff66ccffWyldKeys:|r   Action Bar 5, button 7: Seal of Light
+|cff66ccffWyldKeys:|r   Action Bar 5, button 8: Blessing of Sacrifice
 |cff66ccffWyldKeys:|r Bindings will be saved for every character that uses account-wide bindings.
 1=ACTIONBUTTON2 2=ACTIONBUTTON3 3=ACTIONBUTTON4 4=ACTIONBUTTON5 5=ACTIONBUTTON6 BUTTON3=TOGGLEAUTORUN BUTTON4=TOGGLEAUTORUN CTRL-1=MULTIACTIONBAR2BUTTON1 CTRL-2=MULTIACTIONBAR2BUTTON2 CTRL-3=MULTIACTIONBAR2BUTTON3 CTRL-4=MULTIACTIONBAR2BUTTON4 CTRL-5=MULTIACTIONBAR2BUTTON7 CTRL-Q=MULTIACTIONBAR2BUTTON8 CTRL-R=REPLY CTRL-X=SITORSTAND CTRL-Z=TOGGLESHEATH E=ACTIONBUTTON8 F8=MOVEBACKWARD F=ACTIONBUTTON10 G=ACTIONBUTTON12 Q=ACTIONBUTTON7 R=ACTIONBUTTON9 S=MOVEBACKWARD SHIFT-1=MULTIACTIONBAR1BUTTON1 SHIFT-2=MULTIACTIONBAR1BUTTON2 SHIFT-3=MULTIACTIONBAR1BUTTON3 SHIFT-4=MULTIACTIONBAR1BUTTON4 SHIFT-5=MULTIACTIONBAR1BUTTON5 SHIFT-E=MULTIACTIONBAR1BUTTON7 SHIFT-F=MULTIACTIONBAR1BUTTON9 SHIFT-Q=MULTIACTIONBAR1BUTTON6 SHIFT-R=MULTIACTIONBAR1BUTTON8 SHIFT-SPACE=MULTIACTIONBAR2BUTTON9 SHIFT-X=MULTIACTIONBAR2BUTTON6 SHIFT-Z=MULTIACTIONBAR2BUTTON5 SHIFT-§=MULTIACTIONBAR1BUTTON10 T=ACTIONBUTTON11 X=MULTIACTIONBAR1BUTTON12 Z=MULTIACTIONBAR1BUTTON11 §=ACTIONBUTTON1
 12:spell1022 1:spell20271 2:spell679 32:macro124 33:macro123 34:macro121 35:item6948 39:item2455 3:spell20287 49:spell10290 4:spell21082 52:spell25780 57:spell498 58:macro122 5:spell639 61:spell1259718 63:spell1311649 66:item858 68:spell20600 69:spell1152 70:item117 71:spell19740 7:spell633 8:spell853

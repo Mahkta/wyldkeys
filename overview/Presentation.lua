@@ -205,7 +205,7 @@ return {
 
   -- A note under each view.
   notes = {
-    theorin = "Retribution paladin with a two-handed weapon, planned to level 60 from Warcraft Tavern's WoW Forever paladin leveling guide. Dashed keys are abilities not reached yet; /kb apply places them once learned. The loop: seal before the pull, Judgement while running in, Holy Strike, both on cooldown, refresh the seal. Seals on 2 and 3 with Shift partners, heals on 4 and 5, auras on Ctrl + 1–3, blessings on Z and X; Blessing of Kings (20) is a click on Action Bar 3. No key yet: Seal of Light (30), Turn Undead and Blessing of Sacrifice (46); tell me if you want them on keys. Note: his 2 talent points are in Protection (Redoubt, which needs a shield).",
+    theorin = "Retribution paladin with a two-handed weapon, planned to level 60 from Warcraft Tavern's WoW Forever paladin leveling guide. Dashed keys are abilities not reached yet; /kb apply places them once learned. The loop: seal before the pull, Judgement while running in, Holy Strike, both on cooldown, refresh the seal. Seals on 2 and 3 with Shift partners, heals on 4 and 5, auras on Ctrl + 1–3, blessings on Z and X; Clicked in a pinch, without keys: Blessing of Kings (20) and Turn Undead on Action Bar 3, Seal of Light (30) and Blessing of Sacrifice (46) on Action Bar 5; they get keys if used more. Note: his 2 talent points are in Protection (Redoubt, which needs a shield).",
     drealltar = "Feral druid focused on gathering (Herbalism and Skinning), planned to level 40 from Warcraft Tavern's druid leveling guide. Dashed keys are abilities not reached yet; /kb apply places them once learned. Forms sit on Ctrl + 1–4 in the game's own form order. Travel Form (30) and Aquatic Form (16) keep this caster bar, so roots, Shadowmeld and heals work while gathering; Dash (Shift + §) and Prowl get you to nodes past mobs. Buffs on Z and X; drink and food on Shift + Z and Shift + X.",
     ["drealltar-cat"] = "Cat Form (20): build with Claw, or Shred from behind; Rake and Rip bleed, Ferocious Bite finishes. Prowl on § switches to the prowl bar.",
     ["drealltar-prowl"] = "While prowling, this bar replaces the cat bar. Shift and Ctrl keys stay as on the normal bar.",
@@ -250,13 +250,13 @@ return {
 
   -- The buttons without keys, the same on every character. Action Bar 3 buttons 10-12 (Click 1-3), Action Bar 4 and
   -- Action Bar 5. Each slot: { what it is for, kind }. Kinds: prof, buff, coat,
-  -- travel, tool, free. Free slots are never touched by /kb apply.
+  -- travel, tool, extra, free. A free slot a character fills shows as extra. Free slots are never touched by /kb apply.
   utility = {
     slots = {
       bar3 = {
         [10] = { "Weapon coating: stone, weightstone or oil for the weapon held (Shift+click: off hand)", "coat" },
-        [11] = { "Rogue: poison 1 (others: free)", "coat" },
-        [12] = { "Rogue: poison 2 (others: free)", "coat" },
+        [11] = { "Class extra (rogue: poison 1), else free", "extra" },
+        [12] = { "Class extra (rogue: poison 2), else free", "extra" },
       },
       bar4 = {
         { "Crafting profession", "prof" },
