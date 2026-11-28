@@ -55,6 +55,8 @@ local KNOWN = {
  Leorn={["Arcane Missiles"]=5143,Frostbolt=116,["Fire Blast"]=2136,Polymorph=118,Shoot=5019,["Frost Nova"]=122,["Walk on Air"]=900001,Fireball=133,["Arcane Intellect"]=1459,["Frost Armor"]=168,["Read Leyline"]=900002,["Conjure Water"]=5504,["Conjure Food"]=587},
  -- level 6: forms and everything feral still to come
  Drealltar={Wrath=5176,Moonfire=8921,["Healing Touch"]=5185,Rejuvenation=774,["Mark of the Wild"]=1126,Thorns=467,Shadowmeld=20580,["Elune's Light"]=900004},
+ -- level 11, as in the game on 28 Nov
+ Theorin={Judgement=20271,["Holy Strike"]=679,["Seal of Righteousness"]=20287,["Seal of the Crusader"]=21082,["Holy Light"]=639,["Lay on Hands"]=633,["Hammer of Justice"]=853,["Blessing of Protection"]=1022,["Will to Survive"]=1259718,["Seal of Fury"]=1311649,Perception=20600,Purify=1152,["Blessing of Might"]=19740,["Devotion Aura"]=10290,["Righteous Fury"]=25780,["Divine Protection"]=498},
  Thorim={["Lightning Bolt"]=403,["Flame Shock"]=8050,["Healing Wave"]=331,["Searing Totem"]=3599,["Strength of Earth Totem"]=8075,["Stoneclaw Totem"]=5730,["Earth Shock"]=8042,Purge=370,["Stoneskin Totem"]=8071,["Earthbind Totem"]=2484,["Lightning Shield"]=324,["Rockbiter Weapon"]=8017,["Flametongue Weapon"]=8024},
 }
 local known=KNOWN[CHAR] or {}

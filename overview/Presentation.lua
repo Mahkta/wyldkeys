@@ -28,6 +28,25 @@ return {
   -- Shorter labels for the key caps, by ability name. Optional; without one the
   -- full name is shown. A soft hyphen (U+00AD) marks where a long word may break.
   short = {
+    ["Seal of Righteousness"] = "Righteous\194\173ness",
+    ["Seal of the Crusader"] = "Crusader",
+    ["Seal of Fury"] = "Fury",
+    ["Seal of Wisdom"] = "Seal of Wisdom",
+    ["Hammer of Justice"] = "HoJ",
+    ["Hammer of Wrath"] = "Hammer of Wrath",
+    ["Blessing of Protection"] = "BoP",
+    ["Blessing of Freedom"] = "Freedom",
+    ["Blessing of Might"] = "Might",
+    ["Blessing of Wisdom"] = "Wisdom",
+    ["Blessing of Kings"] = "Kings",
+    ["Devotion Aura"] = "Devotion",
+    ["Retribution Aura"] = "Ret. Aura",
+    ["Concentration Aura"] = "Concen\194\173tration",
+    ["Righteous Fury"] = "Righteous Fury",
+    ["Divine Protection"] = "Divine Prot.",
+    ["Divine Intervention"] = "Divine Interv.",
+    ["Will to Survive"] = "Will to Survive",
+    ["Consecration"] = "Conse\194\173cration",
     ["Sunder Armor"] = "Sunder",
     ["Demoralizing Shout"] = "Demo Shout",
     ["Defensive Stance"] = "Def. Stance",
@@ -80,6 +99,10 @@ return {
   -- What a free key is meant for later, per view. "Name (level N)" shows "Name"
   -- on the key; write { "long text", "Key text" } to choose the key text.
   later = {
+    theorin = {
+      ["F"] = { "Repentance (Retribution talent, when taken)", "Repentance" },
+      ["Shift+2"] = { "Seal of Righteousness, when Seal of Command (Retribution talent, about 20) takes 2", "Righteous\194\173ness" },
+    },
     galdorin = {
       ["Ctrl+3"] = { "Berserker Stance (level 30)", "Berserker" },
     },
@@ -124,10 +147,24 @@ return {
   categories = {
     galdorin = { ["Ctrl+1"] = "alt", ["Ctrl+2"] = "alt", ["Ctrl+3"] = "alt" },
     drealltar = { ["Ctrl+1"] = "alt", ["Ctrl+2"] = "alt", ["Ctrl+3"] = "alt", ["Ctrl+4"] = "alt" },
+    theorin = { ["Ctrl+1"] = "alt", ["Ctrl+2"] = "alt", ["Ctrl+3"] = "alt", ["Ctrl+4"] = "alt" },
   },
 
   -- An extra line in the key's details, per view.
   hints = {
+    theorin = {
+      ["§"] = "Judgement: cast while running in, then on cooldown with Holy Strike. Does not use up the seal.",
+      ["2"] = "The main seal. Seal of Command (Retribution talent, about level 20) takes this key; Seal of Righteousness then moves to Shift + 2.",
+      ["E"] = "Hammer of Justice stuns, which also stops a cast: E interrupts on every character.",
+      ["T"] = "Exorcism (20): the ranged pull, on undead and demons only.",
+      ["Q"] = "Lay on Hands: a full heal that uses all your mana. The emergency button, like Evasion on Meagor's Q.",
+      ["Shift+1"] = "Will to Survive: breaks stuns. Human racial, on the same key as Meagor's Escape Artist.",
+      ["Shift+3"] = "Seal of Fury: the tank seal. Its Judgement taunts, handy to pull a mob off a friend.",
+      ["Shift+4"] = "Hammer of Wrath (44): execute on low-health targets, the same key as Execute on Galdorin.",
+      ["Shift+F"] = "Cleanse (42) replaces Purify.",
+      ["Shift+Space"] = "Divine Shield (32) replaces Divine Protection; they share a cooldown.",
+      ["Ctrl+4"] = "Righteous Fury: more threat, for tanking with a shield. Not needed as Retribution.",
+    },
     drealltar = {
       ["§"] = "Shadowmeld: hide while standing still, also to drop threat. Night elf racial.",
       ["T"] = "Faerie Fire pulls from range without leaving a form; the same key in every form.",
@@ -168,6 +205,7 @@ return {
 
   -- A note under each view.
   notes = {
+    theorin = "Retribution paladin with a two-handed weapon, planned to level 60 from Warcraft Tavern's WoW Forever paladin leveling guide. Dashed keys are abilities not reached yet; /kb apply places them once learned. The loop: seal before the pull, Judgement while running in, Holy Strike, both on cooldown, refresh the seal. Seals on 2 and 3 with Shift partners, heals on 4 and 5, auras on Ctrl + 1–3, blessings on Z and X; Blessing of Kings (20) is a click on Action Bar 3. No key yet: Seal of Light (30), Turn Undead and Blessing of Sacrifice (46); tell me if you want them on keys. Note: his 2 talent points are in Protection (Redoubt, which needs a shield).",
     drealltar = "Feral druid focused on gathering (Herbalism and Skinning), planned to level 40 from Warcraft Tavern's druid leveling guide. Dashed keys are abilities not reached yet; /kb apply places them once learned. Forms sit on Ctrl + 1–4 in the game's own form order. Travel Form (30) and Aquatic Form (16) keep this caster bar, so roots, Shadowmeld and heals work while gathering; Dash (Shift + §) and Prowl get you to nodes past mobs. Buffs on Z and X; drink and food on Shift + Z and Shift + X.",
     ["drealltar-cat"] = "Cat Form (20): build with Claw, or Shred from behind; Rake and Rip bleed, Ferocious Bite finishes. Prowl on § switches to the prowl bar.",
     ["drealltar-prowl"] = "While prowling, this bar replaces the cat bar. Shift and Ctrl keys stay as on the normal bar.",
@@ -186,8 +224,14 @@ return {
 
   -- Each character's level, and the level (or a note) at which an ability in
   -- Config.lua arrives. Keys for abilities above the level are drawn dashed.
-  level = { drealltar = 8 },
+  level = { drealltar = 8, theorin = 11 },
   learnedAt = {
+    theorin = {
+      ["Redemption"] = 12, ["Blessing of Wisdom"] = 14, ["Retribution Aura"] = 16,
+      ["Blessing of Freedom"] = 18, ["Blessing of Kings"] = 20, Consecration = 20, Exorcism = 20,
+      ["Flash of Light"] = 20, ["Concentration Aura"] = 22, ["Divine Intervention"] = 30,
+      ["Seal of Wisdom"] = 38, ["Hammer of Wrath"] = 44,
+    },
     drealltar = {
       ["Entangling Roots"] = 8, ["Nature's Grasp"] = 10, Regrowth = 12, Revive = 12,
       ["Cure Poison"] = 14, ["Faerie Fire"] = 18, Hibernate = 18, Rebirth = 20,

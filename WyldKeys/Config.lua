@@ -328,6 +328,54 @@ ns.Config = {
   -- listed as "not learned" at /kb apply and placed once he has them.
   -- Forms on Ctrl+1-4 in the game's own form order. Travel and Aquatic Form use
   -- the main (caster) bar, so the gathering keys work in them.
+  -- Theorin: human Retribution paladin with a two-handed weapon, planned from
+  -- Warcraft Tavern's WoW Forever paladin leveling guide (abilities by level).
+  ["Theorin"] = {
+    keys = {
+      ["§"] = "Judgement",            -- 4; cast while running in
+      ["1"] = "Holy Strike",          -- 6; on cooldown with Judgement
+      ["2"] = "Seal of Righteousness", -- the main seal; Seal of Command (Ret talent, ~20) takes this key
+      ["3"] = "Seal of the Crusader",
+      ["4"] = "Holy Light",
+      ["5"] = "Flash of Light",       -- 20
+      ["Q"] = "Lay on Hands",         -- 10; the emergency button
+      ["E"] = "Hammer of Justice",    -- 8; stun, also stops a cast (E interrupts on everyone)
+      ["R"] = "Consecration",         -- 20; multi-target
+      ["T"] = "Exorcism",             -- 20; ranged pull on undead and demons
+      ["G"] = "Blessing of Protection", -- 10
+      ["Shift+1"] = "Will to Survive", -- human racial: breaks stuns, like Escape Artist on Meagor
+      ["Shift+3"] = "Seal of Fury",   -- 10; the tank seal, its Judgement taunts
+      ["Shift+4"] = "Hammer of Wrath", -- 44; execute, as Execute on Galdorin's Shift+4
+      ["Shift+5"] = "Seal of Wisdom", -- 38; mana back from Judgement
+      ["Shift+Q"] = BEST_POTION,
+      ["Shift+E"] = "Divine Intervention", -- 30; save a party member
+      ["Shift+R"] = "Perception",     -- human racial
+      ["Shift+F"] = "Purify",         -- 8; Cleanse (42) replaces it
+      ["Shift+§"] = "Blessing of Freedom", -- 18; breaks roots and snares
+      ["Z"] = "Blessing of Might",    -- 4; the Retribution blessing
+      ["X"] = "Blessing of Wisdom",   -- 14
+      ["Ctrl+1"] = "Devotion Aura",
+      ["Ctrl+2"] = "Retribution Aura", -- 16
+      ["Ctrl+3"] = "Concentration Aura", -- 22
+      ["Ctrl+4"] = "Righteous Fury",  -- threat, for tanking with a shield
+      ["Ctrl+5"] = "Redemption",      -- 12 (class quest)
+      ["Shift+Z"] = BEST_DRINK,
+      ["Shift+X"] = BEST_FOOD,
+      ["Ctrl+Q"] = BEST_BANDAGE,
+      ["Shift+Space"] = "Divine Protection", -- 6; the most used mitigation; Divine Shield (32) replaces it
+      -- Bars without keys (shared slots in Layout.lua)
+      ["Click 1"] = COAT,
+      ["Click 2"] = "Blessing of Kings", -- 20
+      ["Bar 4 1"] = "Blacksmithing",
+      ["Bar 4 2"] = First("Smelting", "Mining"),
+      ["Bar 4 4"] = "Find Minerals",
+      ["Bar 5 1"] = Best("strelixir"),
+      ["Bar 5 4"] = Best("strscroll"),
+    },
+    macros = {
+      ["WK Coat"] = COAT_MACRO,
+    },
+  },
   ["Drealltar"] = {
     keys = {
       ["§"] = "Shadowmeld",           -- night elf racial: hide, drop threat
