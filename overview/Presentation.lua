@@ -114,12 +114,10 @@ return {
       ["Shift+2"] = { "Death Mark (talent, about level 40)", "Death Mark" },
       ["Shift+F"] = { "Kidney Shot (level 30)", "Kidney Shot" },
       ["Shift+5"] = "Blind (level 34)",
-      ["Shift+E"] = "Shank (level 24)",
       ["X"] = { "Preparation (talent, level 30)", "Preparation" },
     },
     ["meagor-stealth"] = {
       ["3"] = "Cheap Shot (level 26)",
-      ["5"] = { "Premeditation (talent, when taken)", "Premeditation" },
     },
     leorn = {
       ["§"] = "Blink (level 20)",
@@ -193,7 +191,10 @@ return {
       ["Shift+1"] = "Escape Artist: gnome racial, frees you from roots and snares. Next to Sprint on Shift + §.",
       ["Shift+Space"] = "Shift + Space is for the mitigation you use most, quick to reach.",
     },
-    ["meagor-stealth"] = { ["1"] = "Ambush: the opener of this build. Needs a dagger in the main hand; Backstab stays on 2 out of stealth." },
+    ["meagor-stealth"] = {
+      ["1"] = "Ambush: the opener of this build. Needs a dagger in the main hand; Backstab stays on 2 out of stealth.",
+      ["5"] = "Premeditation: two combo points on the target before the opener, from stealth. Spend them within 10 seconds.",
+    },
     leorn = {
       ["Shift+2"] = "Frostfire Bolt (level 40) can take this key if it beats Fireball.",
       ["Shift+§"] = "Skyborne racial: free, steerable slow fall.",

@@ -63,6 +63,7 @@
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, 1: Ambush
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, 2: Garrote
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, 4: Pick Pocket
+|cff66ccffWyldKeys:|r   Stance/stealth bar 1, 5: Premeditation
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, Q: Evasion
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, E: Kick
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, R: best bomb in your bags (Large Copper Bomb)
@@ -73,6 +74,7 @@
 |cff66ccffWyldKeys:|r   Action Bar 2, Shift+3: Rupture
 |cff66ccffWyldKeys:|r   Action Bar 2, Shift+4: Expose Armor
 |cff66ccffWyldKeys:|r   Action Bar 2, Shift+Q (healing potion): best healing potion in your bags (Lesser Healing Potion)
+|cff66ccffWyldKeys:|r   Action Bar 2, Shift+E: Shank
 |cff66ccffWyldKeys:|r   Action Bar 2, Shift+R: Eureka!
 |cff66ccffWyldKeys:|r   Action Bar 2, Shift+§: Sprint  (replaces Item117)
 |cff66ccffWyldKeys:|r   Action Bar 2, Z: Explosive Rocket
@@ -125,14 +127,16 @@
 [mock]   /use Coarse Sharpening Stone
 [mock]   /use [mod:shift] 17; 16
 |cff66ccffWyldKeys:|r Macro WK Stone created.
-|cff66ccffWyldKeys:|r Abilities placed: 29 of 51.
+|cff66ccffWyldKeys:|r Abilities placed: 29 of 53.
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Vanish (Main bar, G)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Ambush (Stance/stealth bar 1, 1)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Garrote (Stance/stealth bar 1, 2)
+|cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Premeditation (Stance/stealth bar 1, 5)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Distract (Stance/stealth bar 1, G)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Escape Artist (Action Bar 2, Shift+1)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Rupture (Action Bar 2, Shift+3)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Expose Armor (Action Bar 2, Shift+4)
+|cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Shank (Action Bar 2, Shift+E)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r best food in your bags (none found) (Action Bar 3, Shift+Z)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r best bandage in your bags (none found) (Action Bar 3, Ctrl+Q)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Feint (Action Bar 3, Shift+Space)
@@ -203,6 +207,7 @@
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, 1: Ambush
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, 2: Garrote
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, 4: Pick Pocket
+|cff66ccffWyldKeys:|r   Stance/stealth bar 1, 5: Premeditation
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, Q: Evasion
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, E: Kick
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, R: best bomb in your bags (Large Copper Bomb)
@@ -213,6 +218,7 @@
 |cff66ccffWyldKeys:|r   Action Bar 2, Shift+3: Rupture
 |cff66ccffWyldKeys:|r   Action Bar 2, Shift+4: Expose Armor
 |cff66ccffWyldKeys:|r   Action Bar 2, Shift+Q (healing potion): best healing potion in your bags (Lesser Healing Potion)
+|cff66ccffWyldKeys:|r   Action Bar 2, Shift+E: Shank
 |cff66ccffWyldKeys:|r   Action Bar 2, Shift+R: Eureka!
 |cff66ccffWyldKeys:|r   Action Bar 2, Shift+§: Sprint
 |cff66ccffWyldKeys:|r   Action Bar 2, Z: Explosive Rocket
