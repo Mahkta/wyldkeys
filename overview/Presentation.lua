@@ -113,7 +113,7 @@ return {
       ["F"] = { "Ghostly Strike (talent, level 25)", "Ghostly Strike" },
       ["Shift+2"] = { "Death Mark (talent, about level 40)", "Death Mark" },
       ["Shift+F"] = { "Kidney Shot (level 30)", "Kidney Shot" },
-      ["Shift+5"] = "Blind (level 34)",
+      ["Ctrl+2"] = "Blind (level 34)",
       ["X"] = { "Preparation (talent, level 30)", "Preparation" },
     },
     ["meagor-stealth"] = {
@@ -146,6 +146,7 @@ return {
     galdorin = { ["Ctrl+1"] = "alt", ["Ctrl+2"] = "alt", ["Ctrl+3"] = "alt" },
     drealltar = { ["Ctrl+1"] = "alt", ["Ctrl+2"] = "alt", ["Ctrl+3"] = "alt", ["Ctrl+4"] = "alt" },
     theorin = { ["Ctrl+1"] = "alt", ["Ctrl+2"] = "alt", ["Ctrl+3"] = "alt", ["Ctrl+4"] = "alt" },
+    meagor = { ["Ctrl+2"] = "util" },
   },
 
   -- An extra line in the key's details, per view.
@@ -188,12 +189,12 @@ return {
     meagor = {
       ["1"] = "Hemorrhage (talent, level 30) replaces Sinister Strike here as the combo point builder.",
       ["Shift+E"] = "Shank gives energy and an extra combo point; use it on cooldown.",
+      ["Shift+5"] = "Premeditation: two combo points on the target, in or out of stealth. Spend them within 10 seconds.",
       ["Shift+1"] = "Escape Artist: gnome racial, frees you from roots and snares. Next to Sprint on Shift + §.",
       ["Shift+Space"] = "Shift + Space is for the mitigation you use most, quick to reach.",
     },
     ["meagor-stealth"] = {
       ["1"] = "Ambush: the opener of this build. Needs a dagger in the main hand; Backstab stays on 2 out of stealth.",
-      ["5"] = "Premeditation: two combo points on the target before the opener, from stealth. Spend them within 10 seconds.",
     },
     leorn = {
       ["Shift+2"] = "Frostfire Bolt (level 40) can take this key if it beats Fireball.",
