@@ -57,6 +57,7 @@
 |cff66ccffWyldKeys:|r   Main bar, Q: Evasion
 |cff66ccffWyldKeys:|r   Main bar, E: Kick
 |cff66ccffWyldKeys:|r   Main bar, R: best bomb in your bags (Large Copper Bomb)
+|cff66ccffWyldKeys:|r   Main bar, F: Ghostly Strike
 |cff66ccffWyldKeys:|r   Main bar, T: macro WK Pull
 |cff66ccffWyldKeys:|r   Main bar, G: Vanish
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, §: Stealth
@@ -127,7 +128,8 @@
 [mock]   /use Coarse Sharpening Stone
 [mock]   /use [mod:shift] 17; 16
 |cff66ccffWyldKeys:|r Macro WK Stone created.
-|cff66ccffWyldKeys:|r Abilities placed: 29 of 53.
+|cff66ccffWyldKeys:|r Abilities placed: 29 of 54.
+|cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Ghostly Strike (Main bar, F)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Vanish (Main bar, G)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Ambush (Stance/stealth bar 1, 1)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Garrote (Stance/stealth bar 1, 2)
@@ -201,6 +203,7 @@
 |cff66ccffWyldKeys:|r   Main bar, Q: Evasion
 |cff66ccffWyldKeys:|r   Main bar, E: Kick
 |cff66ccffWyldKeys:|r   Main bar, R: best bomb in your bags (Large Copper Bomb)
+|cff66ccffWyldKeys:|r   Main bar, F: Ghostly Strike
 |cff66ccffWyldKeys:|r   Main bar, T: macro WK Pull
 |cff66ccffWyldKeys:|r   Main bar, G: Vanish
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, §: Stealth

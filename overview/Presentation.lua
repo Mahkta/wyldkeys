@@ -110,7 +110,6 @@ return {
       ["E"] = { "Pummel (level 38, Berserker Stance); Shield Bash needs a shield", "Pummel" },
     },
     meagor = {
-      ["F"] = { "Ghostly Strike (talent, level 25)", "Ghostly Strike" },
       ["Shift+2"] = { "Death Mark (talent, about level 40)", "Death Mark" },
       ["Shift+F"] = { "Kidney Shot (level 30)", "Kidney Shot" },
       ["Ctrl+2"] = "Blind (level 34)",

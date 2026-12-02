@@ -184,6 +184,7 @@ ns.Config = {
       ["E"] = "Kick",
       ["R"] = BEST_BOMB,
       ["T"] = PULL,
+      ["F"] = "Ghostly Strike",       -- Subtlety talent (25); on cooldown
       ["G"] = "Vanish",               -- level 22
       ["Shift+1"] = "Escape Artist",  -- gnome racial: breaks roots and snares, beside Sprint
       ["Shift+3"] = "Rupture",        -- bleed finisher, beside Eviscerate
