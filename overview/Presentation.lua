@@ -144,12 +144,19 @@ return {
   -- doesn't fit (for example stances on Ctrl keys).
   categories = {
     meagor = { ["Ctrl+2"] = "util" },
-    thorim = { F1 = "rare", F2 = "rare", F3 = "rare", F4 = "rare" },
+    leorn = { ["Ctrl+2"] = "def" },
+    theorin = { ["Ctrl+2"] = "def" },
+    drealltar = { ["Ctrl+2"] = "def" },
+    thorim = { F1 = "rare", F2 = "rare", F3 = "rare", F4 = "rare", ["Ctrl+2"] = "def" },
   },
 
   -- An extra line in the key's details, per view.
   hints = {
+    thorim = {
+      ["Ctrl+2"] = "Mana potion, the best in the bags at /kb apply. Shares its cooldown with the healing potion on Shift + Q.",
+    },
     theorin = {
+      ["Ctrl+2"] = "Mana potion, the best in the bags at /kb apply. Shares its cooldown with the healing potion on Shift + Q.",
       ["§"] = "Judgement: cast while running in, then on cooldown with Holy Strike. Does not use up the seal.",
       ["2"] = "The main seal. Seal of Command (Retribution talent, about level 20) takes this key; Seal of Righteousness then moves to Shift + 2.",
       ["E"] = "Hammer of Justice stuns, which also stops a cast: E interrupts on every character.",
@@ -163,6 +170,7 @@ return {
       ["F4"] = "Righteous Fury: more threat, for tanking with a shield. Not needed as Retribution.",
     },
     drealltar = {
+      ["Ctrl+2"] = "Mana potion, the best in the bags at /kb apply. Shares its cooldown with the healing potion on Shift + Q.",
       ["§"] = "Shadowmeld: hide while standing still, also to drop threat. Night elf racial.",
       ["T"] = "Faerie Fire pulls from range without leaving a form; the same key in every form.",
       ["Shift+R"] = "Elune's Light: +10% crit for 15 seconds. Night elf racial, like Meagor's Eureka! on the same key.",
@@ -199,6 +207,7 @@ return {
       ["Shift+§"] = "Skyborne racial: free, steerable slow fall.",
       ["Ctrl+4"] = "Skyborne racial: +50% health and mana regeneration for 15 sec, between fights.",
       ["F1"] = "Ice Armor (30) replaces Frost Armor. Only one armor is active at a time, like a stance.",
+      ["Ctrl+2"] = "Mana potion, the best in the bags at /kb apply. Shares its cooldown with the healing potion on Shift + Q.",
       ["Ctrl+3"] = "Press once for water, again for food.",
     },
   },

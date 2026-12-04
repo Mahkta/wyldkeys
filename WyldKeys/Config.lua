@@ -48,7 +48,7 @@
 -- The same on every character:
 --   F1-F4      stances, forms or auras (warrior stances, druid forms, paladin
 --              auras, mage armors); a healer can keep targeting there instead
---   Ctrl+1-5   long buffs and out-of-combat spells
+--   Ctrl+1-5   long buffs and out-of-combat spells; casters: mana potion on Ctrl+2
 --   Shift+Z/X  casters with mana: drink / food; others: food on Shift+Z
 --   Ctrl+Q     bandages
 --   Shift+Space  the damage mitigation used most often
@@ -284,6 +284,7 @@ ns.Config = {
       ["Bar 5 1"] = Best("intelixir"),
       ["Bar 5 4"] = Best("intscroll"),
       ["Ctrl+1"] = "Ancestral Spirit",
+      ["Ctrl+2"] = Best("mana"),        -- mana potion; shares the cooldown with Shift+Q
     },
     macros = {
       ["WK Coat"] = COAT_MACRO,
@@ -310,6 +311,7 @@ ns.Config = {
       ["Shift+Q"] = BEST_POTION,
       ["X"] = "Dampen Magic",          -- level 12; group buff, Amplify Magic (18) goes on Z
       ["Ctrl+1"] = "Arcane Intellect",
+      ["Ctrl+2"] = Best("mana"),        -- mana potion; shares the cooldown with Shift+Q
       ["F1"] = "Frost Armor",         -- Ice Armor (30) replaces it
       ["Ctrl+3"] = Macro("WK Conjure", "Conjure water, then food"),
       ["Shift+Z"] = BEST_DRINK,
@@ -372,6 +374,7 @@ ns.Config = {
       ["F3"] = "Concentration Aura", -- 22
       ["F4"] = "Righteous Fury",  -- threat, for tanking with a shield
       ["Ctrl+5"] = "Redemption",      -- 12 (class quest)
+      ["Ctrl+2"] = Best("mana"),        -- mana potion; shares the cooldown with Shift+Q
       ["Shift+Z"] = BEST_DRINK,
       ["Shift+X"] = BEST_FOOD,
       ["Ctrl+Q"] = BEST_BANDAGE,
@@ -418,6 +421,7 @@ ns.Config = {
       ["F3"] = "Cat Form",        -- 20 (quest)
       ["F4"] = "Travel Form",     -- 30; gathers herbs without leaving form
       ["Ctrl+5"] = "Revive",          -- 12
+      ["Ctrl+2"] = Best("mana"),        -- mana potion; shares the cooldown with Shift+Q
       ["Shift+Z"] = BEST_DRINK,
       ["Shift+X"] = BEST_FOOD,
       ["Ctrl+Q"] = BEST_BANDAGE,
