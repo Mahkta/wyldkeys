@@ -303,6 +303,7 @@ ns.Config = {
       ["5"] = "Frostbolt",
       ["Q"] = "Fire Blast",
       ["R"] = "Arcane Explosion",      -- level 14
+      ["Shift+R"] = "Flamestrike",     -- level 16; ground-targeted, beside Arcane Explosion
       ["F"] = "Polymorph",
       ["T"] = PULL,
       ["G"] = "Frost Nova",

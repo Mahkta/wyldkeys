@@ -123,7 +123,7 @@ return {
       ["§"] = "Blink (level 20)",
       ["2"] = { "Arcane Blast (Arcane talent, level 20)", "Arc. Blast" },
       ["3"] = { "Arcane Wrath (Arcane talent, level 25)", "Arc. Wrath" },
-      ["4"] = { "an arcane spell (none planned yet)", "Arcane" },
+      ["4"] = { "Arcane Power (Arcane talent, level 40)", "Arc. Power" },
       ["E"] = { "Counterspell (level 24)", "Counter\194\173spell" },
       ["Shift+1"] = "Blizzard (level 20)",
       ["Shift+3"] = { "Cone of Cold (level 26)", "Cone of Cold" },
@@ -131,7 +131,6 @@ return {
       ["Shift+5"] = { "Mana Shield (level 20)", "Mana Shield" },
       ["Z"] = { "Amplify Magic (level 18), group buff", "Amplify" },
       ["Shift+E"] = { "Presence of Mind (Arcane talent, level 30)", "PoM" },
-      ["Shift+R"] = { "Arcane Power (Arcane talent, level 40)", "Arc. Power" },
       ["Shift+F"] = { "Evocation (level 20)", "Evo\194\173cation" },
     },
     thorim = {
@@ -144,7 +143,7 @@ return {
   -- doesn't fit (for example stances on Ctrl keys).
   categories = {
     meagor = { ["Ctrl+2"] = "util" },
-    leorn = { ["Ctrl+2"] = "def" },
+    leorn = { ["Ctrl+2"] = "def", ["Shift+R"] = "aoe" },
     theorin = { ["Ctrl+2"] = "def" },
     drealltar = { ["Ctrl+2"] = "def" },
     thorim = { F1 = "rare", F2 = "rare", F3 = "rare", F4 = "rare", ["Ctrl+2"] = "def" },
@@ -207,6 +206,7 @@ return {
       ["Shift+§"] = "Skyborne racial: free, steerable slow fall.",
       ["Ctrl+4"] = "Skyborne racial: +50% health and mana regeneration for 15 sec, between fights.",
       ["F1"] = "Ice Armor (30) replaces Frost Armor. Only one armor is active at a time, like a stance.",
+      ["Shift+R"] = "Flamestrike: place it with the mouse, then click. Pairs with Arcane Explosion on R for groups of mobs.",
       ["Ctrl+2"] = "Mana potion, the best in the bags at /kb apply. Shares its cooldown with the healing potion on Shift + Q.",
       ["Ctrl+3"] = "Press once for water, again for food.",
     },
@@ -223,7 +223,7 @@ return {
     ["galdorin-battle"] = "Arms in Battle Stance with the two-hander. Only the main bar keys § 1–5 Q E R F T G change with the stance; Shift, Z, X and Ctrl keys stay as on the tank layout.",
     meagor = "Planned for the Subtlety Ambush build (Warcraft Tavern's rogue leveling guide): open with Ambush from stealth, build with Hemorrhage from 30, Ghostly Strike on cooldown for extra Ambushes. Dashed keys are kept free for what comes later. Finishers sit on 3 and 4 with their Shift partners (Rupture, Expose Armor); Kidney Shot, a stun finisher, goes on Shift + F at 30. Death Mark, the last Subtlety talent (about level 40), goes on Shift + 2 for burst in combat with Slice and Dice; Preparation, used before a fight, goes on X. Racials: Escape Artist on Shift + 1, Eureka! on Shift + R. Stealth switches to the stealth bar automatically; see the stealth view.",
     ["meagor-stealth"] = "In stealth, the stealth bar replaces the main bar keys § 1–5 Q E R F T G. Shift and Ctrl keys stay as on the normal bar.",
-    leorn = "Arcane mage, planned to level 40, with 1–4 kept for arcane spells. Dashed keys are kept free for what comes later. Drink and food on Shift + Z and Shift + X and bandages on Ctrl + Q are the best in the bags at /kb apply; run it again after conjuring a better rank. Amplify and Dampen Magic (group buffs, used situationally) sit on Z and X; Arcane Intellect on Ctrl + 1; the armors on F1 and F2 (Mage Armor, 34), one at a time like stances. Flamestrike, teleports and portals stay in the spellbook.",
+    leorn = "Arcane mage, planned to level 40, with 1–4 kept for arcane spells. Dashed keys are kept free for what comes later. Drink and food on Shift + Z and Shift + X and bandages on Ctrl + Q are the best in the bags at /kb apply; run it again after conjuring a better rank. Amplify and Dampen Magic (group buffs, used situationally) sit on Z and X; Arcane Intellect on Ctrl + 1; the armors on F1 and F2 (Mage Armor, 34), one at a time like stances. Area spells on R (Arcane Explosion) and Shift + R (Flamestrike); teleports and portals stay in the spellbook.",
     thorim = "Damage first while levelling, up to level 20. The layout is reworked at 20, when Call of the Elements and the other totem spells arrive. Stoneform (dwarf racial) gets a key then too. Cure Poison (16) and Tremor Totem (18) are placed by /kb apply once learned.",
   },
 
