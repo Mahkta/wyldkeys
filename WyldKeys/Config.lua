@@ -33,6 +33,7 @@
 --                  Shift+F  Shift+§  Z  X
 --   Action Bar 3:  Ctrl+1 … Ctrl+5  Shift+Z  Shift+X  Ctrl+Q
 --                  Click 1-3 (buttons 10-12, no key)
+--   F1 … F4:       Action Bar 5 buttons 9-12; stances, forms, auras or armors
 --   Action Bar 4 and 5, no keys:  "Bar 4 1" … "Bar 4 12", "Bar 5 1" … "Bar 5 12".
 --                  The shared slots are in Layout.lua (ns.UTILITY); a character
 --                  sets the rest, and false leaves a shared slot alone.
@@ -45,9 +46,9 @@
 --   BEST_BANDAGE                   the best bandage in the bags at /kb apply
 --
 -- The same on every character:
---   Ctrl+1-5   stances, forms or auras (warrior stances, druid forms, paladin
---              auras); classes without them use these keys for long buffs and
---              out-of-combat spells
+--   F1-F4      stances, forms or auras (warrior stances, druid forms, paladin
+--              auras, mage armors); a healer can keep targeting there instead
+--   Ctrl+1-5   long buffs and out-of-combat spells
 --   Shift+Z/X  casters with mana: drink / food; others: food on Shift+Z
 --   Ctrl+Q     bandages
 --   Shift+Space  the damage mitigation used most often
@@ -119,8 +120,8 @@ ns.Config = {
       ["Shift+F"] = "Challenging Shout", -- level 26; area taunt, next to Taunt on F
       ["Z"] = "Battle Shout",
       -- Stances on Ctrl+1-3 (Berserker Stance at 30 gets Ctrl+3).
-      ["Ctrl+1"] = Macro("WK Arms", "Arms: Battle Stance and Arms set"),
-      ["Ctrl+2"] = Macro("WK Tank", "Tank: Defensive Stance and Tanking set"),
+      ["F1"] = Macro("WK Arms", "Arms: Battle Stance and Arms set"),
+      ["F2"] = Macro("WK Tank", "Tank: Defensive Stance and Tanking set"),
       ["Shift+Z"] = BEST_FOOD,
       ["Ctrl+Q"] = BEST_BANDAGE,
       -- Bars without keys (shared slots in Layout.lua)
@@ -272,6 +273,11 @@ ns.Config = {
       ["Ctrl+Q"] = BEST_BANDAGE,
       -- Bars without keys (shared slots in Layout.lua)
       ["Click 1"] = COAT,
+      -- F1-F4 keep the game's targeting, for healing: yourself, party 1-3
+      ["F1"] = Macro("WK Target Me", "Target yourself"),
+      ["F2"] = Macro("WK Party 1", "Target party member 1"),
+      ["F3"] = Macro("WK Party 2", "Target party member 2"),
+      ["F4"] = Macro("WK Party 3", "Target party member 3"),
       ["Bar 4 1"] = "Leatherworking",
       ["Bar 4 2"] = "Skinning",
       ["Bar 4 4"] = "Find Treasure",
@@ -281,6 +287,10 @@ ns.Config = {
     },
     macros = {
       ["WK Coat"] = COAT_MACRO,
+      ["WK Target Me"] = "/target player",
+      ["WK Party 1"] = "/target party1",
+      ["WK Party 2"] = "/target party2",
+      ["WK Party 3"] = "/target party3",
     },
   },
 
@@ -300,7 +310,7 @@ ns.Config = {
       ["Shift+Q"] = BEST_POTION,
       ["X"] = "Dampen Magic",          -- level 12; group buff, Amplify Magic (18) goes on Z
       ["Ctrl+1"] = "Arcane Intellect",
-      ["Ctrl+2"] = "Frost Armor",
+      ["F1"] = "Frost Armor",         -- Ice Armor (30) replaces it
       ["Ctrl+3"] = Macro("WK Conjure", "Conjure water, then food"),
       ["Shift+Z"] = BEST_DRINK,
       ["Shift+X"] = BEST_FOOD,
@@ -357,10 +367,10 @@ ns.Config = {
       ["Shift+§"] = "Blessing of Freedom", -- 18; breaks roots and snares
       ["Z"] = "Blessing of Might",    -- 4; the Retribution blessing
       ["X"] = "Blessing of Wisdom",   -- 14
-      ["Ctrl+1"] = "Devotion Aura",
-      ["Ctrl+2"] = "Retribution Aura", -- 16
-      ["Ctrl+3"] = "Concentration Aura", -- 22
-      ["Ctrl+4"] = "Righteous Fury",  -- threat, for tanking with a shield
+      ["F1"] = "Devotion Aura",
+      ["F2"] = "Retribution Aura", -- 16
+      ["F3"] = "Concentration Aura", -- 22
+      ["F4"] = "Righteous Fury",  -- threat, for tanking with a shield
       ["Ctrl+5"] = "Redemption",      -- 12 (class quest)
       ["Shift+Z"] = BEST_DRINK,
       ["Shift+X"] = BEST_FOOD,
@@ -403,10 +413,10 @@ ns.Config = {
       ["Shift+§"] = "Dash",           -- 26, Cat Form
       ["Z"] = "Mark of the Wild",
       ["X"] = "Thorns",
-      ["Ctrl+1"] = "Bear Form",       -- 10 (quest)
-      ["Ctrl+2"] = "Aquatic Form",    -- 16 (quest)
-      ["Ctrl+3"] = "Cat Form",        -- 20 (quest)
-      ["Ctrl+4"] = "Travel Form",     -- 30; gathers herbs without leaving form
+      ["F1"] = "Bear Form",       -- 10 (quest)
+      ["F2"] = "Aquatic Form",    -- 16 (quest)
+      ["F3"] = "Cat Form",        -- 20 (quest)
+      ["F4"] = "Travel Form",     -- 30; gathers herbs without leaving form
       ["Ctrl+5"] = "Revive",          -- 12
       ["Shift+Z"] = BEST_DRINK,
       ["Shift+X"] = BEST_FOOD,

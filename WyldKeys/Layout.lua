@@ -53,7 +53,17 @@ ns.CTRL = {
 local function clickKeys(bar) local t = {} for i = 1, 12 do t[i] = bar .. " " .. i end return t end
 local BUTTONS = {} for i = 1, 12 do BUTTONS[i] = "button " .. i end
 ns.BAR4 = { barText = "Action Bar 4", keys = clickKeys("Bar 4"), labels = BUTTONS }
-ns.BAR5 = { barText = "Action Bar 5", keys = clickKeys("Bar 5"), labels = BUTTONS }
+ns.BAR5 = { barText = "Action Bar 5", keys = clickKeys("Bar 5"), labels = {} }
+for i = 1, 12 do ns.BAR5.labels[i] = "button " .. i end
+
+-- F1-F4 press Action Bar 5 buttons 9-12: stances, forms, auras or armors.
+-- They replace the game's default F1-F4 (target yourself and party members);
+-- a character can put targeting macros there instead (see Thorim).
+ns.FKEYS = { command = "MULTIACTIONBAR4BUTTON", first = 9, keys = { "F1", "F2", "F3", "F4" } }
+for i, key in ipairs(ns.FKEYS.keys) do
+  ns.BAR5.keys[ns.FKEYS.first + i - 1] = key
+  ns.BAR5.labels[ns.FKEYS.first + i - 1] = key .. " (button " .. (ns.FKEYS.first + i - 1) .. ")"
+end
 
 -- Other bindings, after the bars: { game key, command, message text }.
 ns.SYSTEM = {
@@ -68,6 +78,7 @@ ns.MANAGED = {}
 for i = 1, 12 do ns.MANAGED[#ns.MANAGED + 1] = "ACTIONBUTTON" .. i end
 for i = 1, 12 do ns.MANAGED[#ns.MANAGED + 1] = "MULTIACTIONBAR1BUTTON" .. i end
 for _, i in ipairs({ 1, 2, 3, 4, 5, 6, 7, 8, 9, 12 }) do ns.MANAGED[#ns.MANAGED + 1] = "MULTIACTIONBAR2BUTTON" .. i end
+for i = 9, 12 do ns.MANAGED[#ns.MANAGED + 1] = "MULTIACTIONBAR4BUTTON" .. i end
 
 -- Key label -> bar and button, for Config.lua. Built from the bars above.
 ns.KEYS = {}
@@ -109,7 +120,7 @@ function ns.Best(kind) return { best = kind } end
 --                  4 tracking  5 Cooking  6 First Aid  7 Fishing
 --                  8 /reload  9 /kb preview  10 /kb apply  11 Hearthstone  12 mount (later)
 --   Action Bar 5:  1 battle elixir  2 guardian elixir  3 mana potion  4 scroll
---                  5 buff food  6 Anti-Venom  7-12 free
+--                  5 buff food  6 Anti-Venom  7-8 free  9-12 F1-F4 (stances, forms, auras)
 --   Action Bar 3:  Click 1 weapon coating, Click 2-3 rogue poisons (else free)
 ns.UTILITY = {
   ["Bar 4 5"] = "Cooking",

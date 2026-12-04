@@ -126,13 +126,14 @@ intr:{n:'Interrupt',bg:'#d63b30',fg:'#fff'},
 sys:{n:'Game function, moved',bg:'#c9d0d8',fg:'#12161b'}
 };
 const ROWS=[
+[['esc','esc',1.25],['gap','',0.5],['F1','F1',1],['F2','F2',1],['F3','F3',1],['F4','F4',1],['gap','',0.5],['F5','F5',1],['F6','F6',1],['F7','F7',1],['F8','F8',1],['gap','',0.5],['F9','F9',1],['F10','F10',1],['F11','F11',1],['F12','F12',1],['gap','',0.25]],
 [['sec','§',1],['1','1',1],['2','2',1],['3','3',1],['4','4',1],['5','5',1],['6','6',1],['7','7',1],['8','8',1],['9','9',1],['0','0',1],['plus','+',1],['acute','´',1],['bs','⌫',2]],
 [['tab','Tab',1.5],['Q','Q',1],['W','W',1],['E','E',1],['R','R',1],['T','T',1],['Y','Y',1],['U','U',1],['I','I',1],['O','O',1],['P','P',1],['Å','Å',1],['uml','¨',1],['ent1','',1.5]],
 [['caps','Caps',1.75],['A','A',1],['S','S',1],['D','D',1],['F','F',1],['G','G',1],['H','H',1],['J','J',1],['K','K',1],['L','L',1],['Ö','Ö',1],['Ä','Ä',1],['apos',"'",1],['ent2','↵',1.25]],
 [['lsh','Shift',1.25],['lt','<',1],['Z','Z',1],['X','X',1],['C','C',1],['V','V',1],['B','B',1],['N','N',1],['M','M',1],['comma',',',1],['dot','.',1],['dash','-',1],['rsh','Shift',2.75]],
 [['ctrl','Ctrl',1.5],['opt','⌥',1.25],['cmd','⌘',1.5],['space','Space',6.25],['cmd2','⌘',1.5],['opt2','⌥',1.25],['gap','',1.75]]
 ];
-const NAME={sec:'§',bs:'Backspace',tab:'Tab',caps:'Caps Lock',ent1:'Enter',ent2:'Enter',lsh:'Shift',rsh:'Shift',ctrl:'Ctrl',opt:'Option',cmd:'Cmd',cmd2:'Cmd',opt2:'Option',space:'Space',plus:'+',acute:'´',uml:'¨',apos:"'",lt:'<',comma:',',dot:'.',dash:'-'};
+const NAME={esc:'Esc',sec:'§',bs:'Backspace',tab:'Tab',caps:'Caps Lock',ent1:'Enter',ent2:'Enter',lsh:'Shift',rsh:'Shift',ctrl:'Ctrl',opt:'Option',cmd:'Cmd',cmd2:'Cmd',opt2:'Option',space:'Space',plus:'+',acute:'´',uml:'¨',apos:"'",lt:'<',comma:',',dot:'.',dash:'-'};
 const nm=id=>NAME[id]||id;
 const DEF={
 base:{sec:{t:'Voice push-to-talk, if this is the backtick key',s:'PTT?'},plus:{t:'Action button 11',s:'Bar 11',ab:1},acute:{t:'Action button 12',s:'Bar 12',ab:1},tab:{t:'Target nearest enemy',s:'Target'},Q:{t:'Turn left'},W:{t:'Move forward',s:'Forward'},E:{t:'Turn right'},R:{t:'Reply to whisper'},T:{t:'Attack target'},Y:{t:'Legacy panel',s:'Legacy'},U:{t:'Reputation',s:'Rep'},O:{t:'Social'},P:{t:'Spellbook',s:'Spells'},A:{t:'Strafe left',s:'Strafe'},S:{t:'Move backward',s:'Back'},D:{t:'Strafe right',s:'Strafe'},F:{t:'Assist target'},G:{t:'Target last hostile'},J:{t:'Guild and Communities',s:'Guild'},K:{t:'Profession book',s:'Profs'},L:{t:'Quest log',s:'Quests'},Z:{t:'Sheathe weapon',mv:'Ctrl + Z'},X:{t:'Sit / swim down',mv:'Ctrl + X'},C:{t:'Character panel',s:'Char'},V:{t:'Enemy nameplates',s:'Plates'},B:{t:'Backpack',s:'Bags'},N:{t:'Talents'},M:{t:'World map',s:'Map'},space:{t:'Jump'},ent2:{t:'Open chat',s:'Chat'}},
@@ -145,7 +146,7 @@ for(let i=1;i<=6;i++)DEF.shift[i]={t:'Action bar page '+i,s:'Page '+i};
 const GEN=/*@GEN@*/null;
 const GLOBAL=GEN.global;
 const FOOD={'1':{a:'Food',c:'ooc'},'2':{a:'Bandage',c:'ooc'}};
-const PROF=Object.assign({general:{n:'All characters',side:'Interrupt',base:{sec:{a:'Opener / mobility',s:'Opener',c:'open'},'1':{a:'Rotation, most used',s:'Rot. 1',c:'core'},'2':{a:'Rotation',s:'Rot. 2',c:'core'},'3':{a:'Rotation',s:'Rot. 3',c:'core'},'4':{a:'Rotation',s:'Rot. 4',c:'core'},'5':{a:'Rotation',s:'Rot. 5',c:'core'},Q:{a:'Short cooldown',s:'Short CD',c:'cd'},E:{a:'Interrupt',c:'intr'},R:{a:'Multi-target abilities',s:'Multi-target',c:'aoe'},F:{a:'Situational / utility (taunt on tanks)',s:'Utility',c:'util'},T:{a:'Ranged pull or ranged attack',s:'Ranged pull',c:'rng'},G:{a:'Defensive cooldown',s:'Defen­sive',c:'def'},Z:{a:'Rarely used: buffs, mounts, consumables',s:'Rare',c:'rare'},X:{a:'Rarely used: buffs, mounts, consumables',s:'Rare',c:'rare'}},
+const PROF=Object.assign({general:{n:'All characters',side:'Interrupt',base:{sec:{a:'Opener / mobility',s:'Opener',c:'open'},'1':{a:'Rotation, most used',s:'Rot. 1',c:'core'},'2':{a:'Rotation',s:'Rot. 2',c:'core'},'3':{a:'Rotation',s:'Rot. 3',c:'core'},'4':{a:'Rotation',s:'Rot. 4',c:'core'},'5':{a:'Rotation',s:'Rot. 5',c:'core'},Q:{a:'Short cooldown',s:'Short CD',c:'cd'},E:{a:'Interrupt',c:'intr'},R:{a:'Multi-target abilities',s:'Multi-target',c:'aoe'},F:{a:'Situational / utility (taunt on tanks)',s:'Utility',c:'util'},T:{a:'Ranged pull or ranged attack',s:'Ranged pull',c:'rng'},G:{a:'Defensive cooldown',s:'Defen­sive',c:'def'},Z:{a:'Rarely used: buffs, mounts, consumables',s:'Rare',c:'rare'},X:{a:'Rarely used: buffs, mounts, consumables',s:'Rare',c:'rare'},F1:{a:'Stance, form, aura or armor 1 (Action Bar 5 button 9)',s:'Stance 1',c:'alt'},F2:{a:'Stance, form, aura or armor 2',s:'Stance 2',c:'alt'},F3:{a:'Stance, form, aura or armor 3',s:'Stance 3',c:'alt'},F4:{a:'Stance, form, aura or armor 4',s:'Stance 4',c:'alt'}},
  shift:{'1':{a:'Secondary rotation, ranks, alternates',s:'Alt 1',c:'alt'},'2':{a:'Secondary rotation, ranks, alternates',s:'Alt 2',c:'alt'},'3':{a:'Secondary rotation, ranks, alternates',s:'Alt 3',c:'alt'},'4':{a:'Secondary rotation, ranks, alternates',s:'Alt 4',c:'alt'},'5':{a:'Secondary rotation, ranks, alternates',s:'Alt 5',c:'alt'},Q:{a:'Healing potion (best in bags)',s:'Potion',c:'def'},E:{a:'Bigger cooldown',s:'Big CD',c:'big'},R:{a:'Bigger cooldown',s:'Big CD',c:'big'},F:{a:'Bigger cooldown',s:'Big CD',c:'big'}},
  ctrl:Object.assign({'3':{a:'Profession tools and other out-of-combat things',s:'Tools',c:'ooc'}},FOOD)}},GEN.profiles);
 const BAR1=['sec','1','2','3','4','5','Q','E','R','F','T','G'];
@@ -187,7 +188,7 @@ function detail(){
  if(p.note)h+='<p class="def">'+p.note+'</p>';
  $('detail').innerHTML=h}
 const UT=GEN.utility;
-const UK={prof:{n:'Profession',bg:'#2f7d4f',fg:'#fff'},buff:{n:'Buff or consumable',bg:'#b8562f',fg:'#fff'},coat:{n:'Weapon coating',bg:'#7a5c2e',fg:'#fff'},travel:{n:'Travel',bg:'#3c6ea8',fg:'#fff'},tool:{n:'WyldKeys',bg:'#5b616b',fg:'#fff'},extra:{n:'Class extra',bg:'#6b4fa0',fg:'#fff'},free:{n:'Free, never touched by /kb apply',bg:'#2c3037',fg:'#e9ebef'}};
+const UK={prof:{n:'Profession',bg:'#2f7d4f',fg:'#fff'},buff:{n:'Buff or consumable',bg:'#b8562f',fg:'#fff'},coat:{n:'Weapon coating',bg:'#7a5c2e',fg:'#fff'},travel:{n:'Travel',bg:'#3c6ea8',fg:'#fff'},tool:{n:'WyldKeys',bg:'#5b616b',fg:'#fff'},extra:{n:'Class extra',bg:'#6b4fa0',fg:'#fff'},fkey:{n:'F1–F4',bg:'#8a6d1f',fg:'#fff'},free:{n:'Free, never touched by /kb apply',bg:'#2c3037',fg:'#e9ebef'}};
 function utility(){
  const p=PROF[prof],who=p.parent||prof,c=UT.chars[who];
  const bars=[['bar3','Action Bar 3','buttons 10–12'],['bar4','Action Bar 4',''],['bar5','Action Bar 5','']];

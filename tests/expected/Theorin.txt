@@ -36,11 +36,16 @@
 |cff66ccffWyldKeys:|r   Ctrl+5 = Action Bar 3 button 7
 |cff66ccffWyldKeys:|r   Ctrl+Q = Action Bar 3 button 8
 |cff66ccffWyldKeys:|r   Shift+Space = Action Bar 3 button 9
+|cff66ccffWyldKeys:|r   F1 = Action Bar 5 button 9
+|cff66ccffWyldKeys:|r   F2 = Action Bar 5 button 10
+|cff66ccffWyldKeys:|r   F3 = Action Bar 5 button 11
+|cff66ccffWyldKeys:|r   F4 = Action Bar 5 button 12
 |cff66ccffWyldKeys:|r   Ctrl+R = Reply to whisper
 |cff66ccffWyldKeys:|r   Ctrl+Z = Sheathe weapon
 |cff66ccffWyldKeys:|r   Ctrl+X = Sit / swim down
 |cff66ccffWyldKeys:|r   Middle button = Autorun
 |cff66ccffWyldKeys:|r Old keys on the main bar, Action Bar 2 and Ctrl+1-3 are cleared first, so 6-0 stop working.
+|cff66ccffWyldKeys:|r F1-F4 press Action Bar 5 buttons 9-12, no longer the game's targeting of yourself and your party.
 |cff66ccffWyldKeys:|r   Macro WK Apply: will be created
 |cff66ccffWyldKeys:|r   Macro WK Coat: will be created
 |cff66ccffWyldKeys:|r   Macro WK Preview: will be created
@@ -67,10 +72,6 @@
 |cff66ccffWyldKeys:|r   Action Bar 2, Shift+§: Blessing of Freedom  (replaces Item117)
 |cff66ccffWyldKeys:|r   Action Bar 2, Z: Blessing of Might
 |cff66ccffWyldKeys:|r   Action Bar 2, X: Blessing of Wisdom
-|cff66ccffWyldKeys:|r   Action Bar 3, Ctrl+1: Devotion Aura
-|cff66ccffWyldKeys:|r   Action Bar 3, Ctrl+2: Retribution Aura
-|cff66ccffWyldKeys:|r   Action Bar 3, Ctrl+3: Concentration Aura
-|cff66ccffWyldKeys:|r   Action Bar 3, Ctrl+4: Righteous Fury
 |cff66ccffWyldKeys:|r   Action Bar 3, Shift+Z: best drink in your bags (none found)
 |cff66ccffWyldKeys:|r   Action Bar 3, Shift+X: best food in your bags (none found)
 |cff66ccffWyldKeys:|r   Action Bar 3, Ctrl+5: Redemption
@@ -97,6 +98,10 @@
 |cff66ccffWyldKeys:|r   Action Bar 5, button 6: best Anti-Venom in your bags (none found)
 |cff66ccffWyldKeys:|r   Action Bar 5, button 7: Seal of Light
 |cff66ccffWyldKeys:|r   Action Bar 5, button 8: Blessing of Sacrifice
+|cff66ccffWyldKeys:|r   Action Bar 5, F1 (button 9): Devotion Aura
+|cff66ccffWyldKeys:|r   Action Bar 5, F2 (button 10): Retribution Aura
+|cff66ccffWyldKeys:|r   Action Bar 5, F3 (button 11): Concentration Aura
+|cff66ccffWyldKeys:|r   Action Bar 5, F4 (button 12): Righteous Fury
 |cff66ccffWyldKeys:|r Bindings will be saved for every character that uses account-wide bindings.
 |cff66ccffWyldKeys:|r This game version has no profession book functions.
 |cff66ccffWyldKeys:|r No profession abilities found in the profession book.
@@ -122,8 +127,6 @@
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Divine Intervention (Action Bar 2, Shift+E)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Blessing of Freedom (Action Bar 2, Shift+§)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Blessing of Wisdom (Action Bar 2, X)
-|cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Retribution Aura (Action Bar 3, Ctrl+2)
-|cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Concentration Aura (Action Bar 3, Ctrl+3)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r best drink in your bags (none found) (Action Bar 3, Shift+Z)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r best food in your bags (none found) (Action Bar 3, Shift+X)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Redemption (Action Bar 3, Ctrl+5)
@@ -135,6 +138,8 @@
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Find Minerals (Action Bar 4, button 4)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Seal of Light (Action Bar 5, button 7)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Blessing of Sacrifice (Action Bar 5, button 8)
+|cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Retribution Aura (Action Bar 5, F2 (button 10))
+|cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Concentration Aura (Action Bar 5, F3 (button 11))
 |cff66ccffWyldKeys:|r Not learned or none in the bags, so those buttons are left as they were: Cooking, First Aid, Fishing, Strength elixir, guardian elixir, Scroll of Strength, buff food, Anti-Venom.
 ---- preview again
 |cff66ccffWyldKeys:|r Preview. Nothing is changed.
@@ -171,11 +176,16 @@
 |cff66ccffWyldKeys:|r   Ctrl+5 = Action Bar 3 button 7
 |cff66ccffWyldKeys:|r   Ctrl+Q = Action Bar 3 button 8
 |cff66ccffWyldKeys:|r   Shift+Space = Action Bar 3 button 9
+|cff66ccffWyldKeys:|r   F1 = Action Bar 5 button 9
+|cff66ccffWyldKeys:|r   F2 = Action Bar 5 button 10
+|cff66ccffWyldKeys:|r   F3 = Action Bar 5 button 11
+|cff66ccffWyldKeys:|r   F4 = Action Bar 5 button 12
 |cff66ccffWyldKeys:|r   Ctrl+R = Reply to whisper
 |cff66ccffWyldKeys:|r   Ctrl+Z = Sheathe weapon
 |cff66ccffWyldKeys:|r   Ctrl+X = Sit / swim down
 |cff66ccffWyldKeys:|r   Middle button = Autorun
 |cff66ccffWyldKeys:|r Old keys on the main bar, Action Bar 2 and Ctrl+1-3 are cleared first, so 6-0 stop working.
+|cff66ccffWyldKeys:|r F1-F4 press Action Bar 5 buttons 9-12, no longer the game's targeting of yourself and your party.
 |cff66ccffWyldKeys:|r   Macro WK Apply: unchanged
 |cff66ccffWyldKeys:|r   Macro WK Coat: unchanged
 |cff66ccffWyldKeys:|r   Macro WK Preview: unchanged
@@ -202,10 +212,6 @@
 |cff66ccffWyldKeys:|r   Action Bar 2, Shift+§: Blessing of Freedom  (replaces Item117)
 |cff66ccffWyldKeys:|r   Action Bar 2, Z: Blessing of Might
 |cff66ccffWyldKeys:|r   Action Bar 2, X: Blessing of Wisdom
-|cff66ccffWyldKeys:|r   Action Bar 3, Ctrl+1: Devotion Aura
-|cff66ccffWyldKeys:|r   Action Bar 3, Ctrl+2: Retribution Aura
-|cff66ccffWyldKeys:|r   Action Bar 3, Ctrl+3: Concentration Aura
-|cff66ccffWyldKeys:|r   Action Bar 3, Ctrl+4: Righteous Fury
 |cff66ccffWyldKeys:|r   Action Bar 3, Shift+Z: best drink in your bags (none found)
 |cff66ccffWyldKeys:|r   Action Bar 3, Shift+X: best food in your bags (none found)
 |cff66ccffWyldKeys:|r   Action Bar 3, Ctrl+5: Redemption
@@ -232,11 +238,15 @@
 |cff66ccffWyldKeys:|r   Action Bar 5, button 6: best Anti-Venom in your bags (none found)
 |cff66ccffWyldKeys:|r   Action Bar 5, button 7: Seal of Light
 |cff66ccffWyldKeys:|r   Action Bar 5, button 8: Blessing of Sacrifice
+|cff66ccffWyldKeys:|r   Action Bar 5, F1 (button 9): Devotion Aura
+|cff66ccffWyldKeys:|r   Action Bar 5, F2 (button 10): Retribution Aura
+|cff66ccffWyldKeys:|r   Action Bar 5, F3 (button 11): Concentration Aura
+|cff66ccffWyldKeys:|r   Action Bar 5, F4 (button 12): Righteous Fury
 |cff66ccffWyldKeys:|r Bindings will be saved for every character that uses account-wide bindings.
-1=ACTIONBUTTON2 2=ACTIONBUTTON3 3=ACTIONBUTTON4 4=ACTIONBUTTON5 5=ACTIONBUTTON6 BUTTON3=TOGGLEAUTORUN BUTTON4=TOGGLEAUTORUN CTRL-1=MULTIACTIONBAR2BUTTON1 CTRL-2=MULTIACTIONBAR2BUTTON2 CTRL-3=MULTIACTIONBAR2BUTTON3 CTRL-4=MULTIACTIONBAR2BUTTON4 CTRL-5=MULTIACTIONBAR2BUTTON7 CTRL-Q=MULTIACTIONBAR2BUTTON8 CTRL-R=REPLY CTRL-X=SITORSTAND CTRL-Z=TOGGLESHEATH E=ACTIONBUTTON8 F8=MOVEBACKWARD F=ACTIONBUTTON10 G=ACTIONBUTTON12 Q=ACTIONBUTTON7 R=ACTIONBUTTON9 S=MOVEBACKWARD SHIFT-1=MULTIACTIONBAR1BUTTON1 SHIFT-2=MULTIACTIONBAR1BUTTON2 SHIFT-3=MULTIACTIONBAR1BUTTON3 SHIFT-4=MULTIACTIONBAR1BUTTON4 SHIFT-5=MULTIACTIONBAR1BUTTON5 SHIFT-E=MULTIACTIONBAR1BUTTON7 SHIFT-F=MULTIACTIONBAR1BUTTON9 SHIFT-Q=MULTIACTIONBAR1BUTTON6 SHIFT-R=MULTIACTIONBAR1BUTTON8 SHIFT-SPACE=MULTIACTIONBAR2BUTTON9 SHIFT-X=MULTIACTIONBAR2BUTTON6 SHIFT-Z=MULTIACTIONBAR2BUTTON5 SHIFT-§=MULTIACTIONBAR1BUTTON10 T=ACTIONBUTTON11 X=MULTIACTIONBAR1BUTTON12 Z=MULTIACTIONBAR1BUTTON11 §=ACTIONBUTTON1
-12:spell1022 1:spell20271 2:spell679 32:macro124 33:macro123 34:macro121 35:item6948 39:item2455 3:spell20287 49:spell10290 4:spell21082 52:spell25780 57:spell498 58:macro122 5:spell639 61:spell1259718 63:spell1311649 66:item858 68:spell20600 69:spell1152 70:item117 71:spell19740 7:spell633 8:spell853
+1=ACTIONBUTTON2 2=ACTIONBUTTON3 3=ACTIONBUTTON4 4=ACTIONBUTTON5 5=ACTIONBUTTON6 BUTTON3=TOGGLEAUTORUN BUTTON4=TOGGLEAUTORUN CTRL-1=MULTIACTIONBAR2BUTTON1 CTRL-2=MULTIACTIONBAR2BUTTON2 CTRL-3=MULTIACTIONBAR2BUTTON3 CTRL-4=MULTIACTIONBAR2BUTTON4 CTRL-5=MULTIACTIONBAR2BUTTON7 CTRL-Q=MULTIACTIONBAR2BUTTON8 CTRL-R=REPLY CTRL-X=SITORSTAND CTRL-Z=TOGGLESHEATH E=ACTIONBUTTON8 F1=MULTIACTIONBAR4BUTTON9 F2=MULTIACTIONBAR4BUTTON10 F3=MULTIACTIONBAR4BUTTON11 F4=MULTIACTIONBAR4BUTTON12 F8=MOVEBACKWARD F=ACTIONBUTTON10 G=ACTIONBUTTON12 Q=ACTIONBUTTON7 R=ACTIONBUTTON9 S=MOVEBACKWARD SHIFT-1=MULTIACTIONBAR1BUTTON1 SHIFT-2=MULTIACTIONBAR1BUTTON2 SHIFT-3=MULTIACTIONBAR1BUTTON3 SHIFT-4=MULTIACTIONBAR1BUTTON4 SHIFT-5=MULTIACTIONBAR1BUTTON5 SHIFT-E=MULTIACTIONBAR1BUTTON7 SHIFT-F=MULTIACTIONBAR1BUTTON9 SHIFT-Q=MULTIACTIONBAR1BUTTON6 SHIFT-R=MULTIACTIONBAR1BUTTON8 SHIFT-SPACE=MULTIACTIONBAR2BUTTON9 SHIFT-X=MULTIACTIONBAR2BUTTON6 SHIFT-Z=MULTIACTIONBAR2BUTTON5 SHIFT-§=MULTIACTIONBAR1BUTTON10 T=ACTIONBUTTON11 X=MULTIACTIONBAR1BUTTON12 Z=MULTIACTIONBAR1BUTTON11 §=ACTIONBUTTON1
+12:spell1022 1:spell20271 2:spell679 32:macro124 33:macro123 34:macro121 35:item6948 39:item2455 3:spell20287 45:spell10290 48:spell25780 4:spell21082 57:spell498 58:macro122 5:spell639 61:spell1259718 63:spell1311649 66:item858 68:spell20600 69:spell1152 70:item117 71:spell19740 7:spell633 8:spell853
 ---- restore
 |cff66ccffWyldKeys:|r Keys and bars put back as they were before /kb apply.
 |cff66ccffWyldKeys:|r |cffffcc00Could not put back action slots:|r 5 (mounts, pets or similar). Drag those back by hand.
-0=ACTIONBUTTON10 1=ACTIONBUTTON1 2=ACTIONBUTTON2 6=ACTIONBUTTON6 BUTTON4=TOGGLEAUTORUN F8=MOVEBACKWARD F9=MULTIACTIONBAR2BUTTON12 Q=TURNLEFT R=REPLY S=MOVEBACKWARD X=SITORSTAND Z=TOGGLESHEATH
+0=ACTIONBUTTON10 1=ACTIONBUTTON1 2=ACTIONBUTTON2 6=ACTIONBUTTON6 BUTTON4=TOGGLEAUTORUN F1=MULTIACTIONBAR4BUTTON9 F2=MULTIACTIONBAR4BUTTON10 F3=MULTIACTIONBAR4BUTTON11 F4=MULTIACTIONBAR4BUTTON12 F8=MOVEBACKWARD F9=MULTIACTIONBAR2BUTTON12 Q=TURNLEFT R=REPLY S=MOVEBACKWARD X=SITORSTAND Z=TOGGLESHEATH
 5:spell639 70:item117

@@ -45,7 +45,8 @@ end
 -- Colour category by position in the key scheme.
 local CATEGORY = {
   base = { sec = "open", ["1"] = "core", ["2"] = "core", ["3"] = "core", ["4"] = "core", ["5"] = "core",
-           Q = "cd", E = "intr", R = "aoe", F = "util", T = "rng", G = "def", Z = "rare", X = "rare" },
+           Q = "cd", E = "intr", R = "aoe", F = "util", T = "rng", G = "def", Z = "rare", X = "rare",
+           F1 = "alt", F2 = "alt", F3 = "alt", F4 = "alt" },
   shift = { sec = "open", ["1"] = "alt", ["2"] = "alt", ["3"] = "alt", ["4"] = "alt", ["5"] = "alt",
             Q = "def", E = "big", R = "big", F = "big", Z = "ooc", X = "ooc", space = "def" },
   ctrl = { ["1"] = "ooc", ["2"] = "ooc", ["3"] = "ooc", ["4"] = "ooc", ["5"] = "ooc", Q = "ooc" },
@@ -140,6 +141,8 @@ local function utilityFor(keys)
   local function put(label, entry)
     local click = label:match("^Click (%d)$")
     local bar, n = label:match("^Bar (%d) (%d+)$")
+    local fk = label:match("^F([1-4])$")
+    if fk then bar, n = "5", tostring(8 + tonumber(fk)) end
     if click then out.bar3[tostring(9 + tonumber(click))] = entry and (abilityName(entry):gsub(":.*$", "")) or nil
     elseif bar then out["bar" .. bar][n] = entry and abilityName(entry) or nil end
   end

@@ -104,7 +104,7 @@ return {
       ["Shift+2"] = { "Seal of Righteousness, when Seal of Command (Retribution talent, about 20) takes 2", "Righteous\194\173ness" },
     },
     galdorin = {
-      ["Ctrl+3"] = { "Berserker Stance (level 30)", "Berserker" },
+      ["F3"] = { "Berserker Stance (level 30)", "Berserker" },
     },
     ["galdorin-battle"] = {
       ["E"] = { "Pummel (level 38, Berserker Stance); Shield Bash needs a shield", "Pummel" },
@@ -119,6 +119,7 @@ return {
       ["3"] = "Cheap Shot (level 26)",
     },
     leorn = {
+      ["F2"] = { "Mage Armor (level 34)", "Mage Armor" },
       ["§"] = "Blink (level 20)",
       ["2"] = { "Arcane Blast (Arcane talent, level 20)", "Arc. Blast" },
       ["3"] = { "Arcane Wrath (Arcane talent, level 25)", "Arc. Wrath" },
@@ -142,10 +143,8 @@ return {
   -- Colour category for a key, per view, where the usual one for that key
   -- doesn't fit (for example stances on Ctrl keys).
   categories = {
-    galdorin = { ["Ctrl+1"] = "alt", ["Ctrl+2"] = "alt", ["Ctrl+3"] = "alt" },
-    drealltar = { ["Ctrl+1"] = "alt", ["Ctrl+2"] = "alt", ["Ctrl+3"] = "alt", ["Ctrl+4"] = "alt" },
-    theorin = { ["Ctrl+1"] = "alt", ["Ctrl+2"] = "alt", ["Ctrl+3"] = "alt", ["Ctrl+4"] = "alt" },
     meagor = { ["Ctrl+2"] = "util" },
+    thorim = { F1 = "rare", F2 = "rare", F3 = "rare", F4 = "rare" },
   },
 
   -- An extra line in the key's details, per view.
@@ -161,15 +160,15 @@ return {
       ["Shift+4"] = "Hammer of Wrath (44): execute on low-health targets, the same key as Execute on Galdorin.",
       ["Shift+F"] = "Cleanse (42) replaces Purify.",
       ["Shift+Space"] = "Divine Shield (32) replaces Divine Protection; they share a cooldown.",
-      ["Ctrl+4"] = "Righteous Fury: more threat, for tanking with a shield. Not needed as Retribution.",
+      ["F4"] = "Righteous Fury: more threat, for tanking with a shield. Not needed as Retribution.",
     },
     drealltar = {
       ["§"] = "Shadowmeld: hide while standing still, also to drop threat. Night elf racial.",
       ["T"] = "Faerie Fire pulls from range without leaving a form; the same key in every form.",
       ["Shift+R"] = "Elune's Light: +10% crit for 15 seconds. Night elf racial, like Meagor's Eureka! on the same key.",
       ["Shift+F"] = "Abolish Poison (26) replaces Cure Poison.",
-      ["Ctrl+1"] = "Dire Bear Form (40) replaces Bear Form.",
-      ["Ctrl+4"] = "Travel Form gathers herbs without leaving the form.",
+      ["F1"] = "Dire Bear Form (40) replaces Bear Form.",
+      ["F4"] = "Travel Form gathers herbs without leaving the form.",
     },
     ["drealltar-cat"] = {
       ["3"] = "Damage finisher, like Eviscerate on Meagor's 3. Sources disagree on 24 or 32.",
@@ -199,23 +198,23 @@ return {
       ["Shift+2"] = "Frostfire Bolt (level 40) can take this key if it beats Fireball.",
       ["Shift+§"] = "Skyborne racial: free, steerable slow fall.",
       ["Ctrl+4"] = "Skyborne racial: +50% health and mana regeneration for 15 sec, between fights.",
-      ["Ctrl+2"] = "Ice Armor (30) or Mage Armor (34) replaces it.",
+      ["F1"] = "Ice Armor (30) replaces Frost Armor. Only one armor is active at a time, like a stance.",
       ["Ctrl+3"] = "Press once for water, again for food.",
     },
   },
 
   -- A note under each view.
   notes = {
-    theorin = "Retribution paladin with a two-handed weapon, planned to level 60 from Warcraft Tavern's WoW Forever paladin leveling guide. Dashed keys are abilities not reached yet; /kb apply places them once learned. The loop: seal before the pull, Judgement while running in, Holy Strike, both on cooldown, refresh the seal. Seals on 2 and 3 with Shift partners, heals on 4 and 5, auras on Ctrl + 1–3, blessings on Z and X; Clicked in a pinch, without keys: Blessing of Kings (20) and Turn Undead on Action Bar 3, Seal of Light (30) and Blessing of Sacrifice (46) on Action Bar 5; they get keys if used more. Note: his 2 talent points are in Protection (Redoubt, which needs a shield).",
-    drealltar = "Feral druid focused on gathering (Herbalism and Skinning), planned to level 40 from Warcraft Tavern's druid leveling guide. Dashed keys are abilities not reached yet; /kb apply places them once learned. Forms sit on Ctrl + 1–4 in the game's own form order. Travel Form (30) and Aquatic Form (16) keep this caster bar, so roots, Shadowmeld and heals work while gathering; Dash (Shift + §) and Prowl get you to nodes past mobs. Buffs on Z and X; drink and food on Shift + Z and Shift + X.",
+    theorin = "Retribution paladin with a two-handed weapon, planned to level 60 from Warcraft Tavern's WoW Forever paladin leveling guide. Dashed keys are abilities not reached yet; /kb apply places them once learned. The loop: seal before the pull, Judgement while running in, Holy Strike, both on cooldown, refresh the seal. Seals on 2 and 3 with Shift partners, heals on 4 and 5, auras on F1–F3 and Righteous Fury on F4, blessings on Z and X; Clicked in a pinch, without keys: Blessing of Kings (20) and Turn Undead on Action Bar 3, Seal of Light (30) and Blessing of Sacrifice (46) on Action Bar 5; they get keys if used more. Note: his 2 talent points are in Protection (Redoubt, which needs a shield).",
+    drealltar = "Feral druid focused on gathering (Herbalism, with Alchemy), planned to level 40 from Warcraft Tavern's druid leveling guide. Dashed keys are abilities not reached yet; /kb apply places them once learned. Forms sit on F1–F4 in the game's own form order. Travel Form (30) and Aquatic Form (16) keep this caster bar, so roots, Shadowmeld and heals work while gathering; Dash (Shift + §) and Prowl get you to nodes past mobs. Buffs on Z and X; drink and food on Shift + Z and Shift + X.",
     ["drealltar-cat"] = "Cat Form (20): build with Claw, or Shred from behind; Rake and Rip bleed, Ferocious Bite finishes. Prowl on § switches to the prowl bar.",
     ["drealltar-prowl"] = "While prowling, this bar replaces the cat bar. Shift and Ctrl keys stay as on the normal bar.",
     ["drealltar-bear"] = "Bear Form (10), laid out like Galdorin's tanking keys: Demoralizing Roar on Q, Bash on the interrupt key E, Swipe on R, Growl on F.",
-    galdorin = "Tank layout, used in Defensive Stance. Ctrl + 1 (Arms) and Ctrl + 2 (Tank) switch stance and equipment set, and Ctrl + 3 is kept for Berserker Stance; see the Battle Stance view for the arms bar. Mocking Blow stays in the spellbook: it only works in Battle Stance, and he tanks in Defensive Stance.",
+    galdorin = "Tank layout, used in Defensive Stance. F1 (Arms) and F2 (Tank) switch stance and equipment set, and F3 is kept for Berserker Stance; see the Battle Stance view for the arms bar. Mocking Blow stays in the spellbook: it only works in Battle Stance, and he tanks in Defensive Stance.",
     ["galdorin-battle"] = "Arms in Battle Stance with the two-hander. Only the main bar keys § 1–5 Q E R F T G change with the stance; Shift, Z, X and Ctrl keys stay as on the tank layout.",
     meagor = "Planned for the Subtlety Ambush build (Warcraft Tavern's rogue leveling guide): open with Ambush from stealth, build with Hemorrhage from 30, Ghostly Strike on cooldown for extra Ambushes. Dashed keys are kept free for what comes later. Finishers sit on 3 and 4 with their Shift partners (Rupture, Expose Armor); Kidney Shot, a stun finisher, goes on Shift + F at 30. Death Mark, the last Subtlety talent (about level 40), goes on Shift + 2 for burst in combat with Slice and Dice; Preparation, used before a fight, goes on X. Racials: Escape Artist on Shift + 1, Eureka! on Shift + R. Stealth switches to the stealth bar automatically; see the stealth view.",
     ["meagor-stealth"] = "In stealth, the stealth bar replaces the main bar keys § 1–5 Q E R F T G. Shift and Ctrl keys stay as on the normal bar.",
-    leorn = "Arcane mage, planned to level 40, with 1–4 kept for arcane spells. Dashed keys are kept free for what comes later. Drink and food on Shift + Z and Shift + X and bandages on Ctrl + Q are the best in the bags at /kb apply; run it again after conjuring a better rank. Amplify and Dampen Magic (group buffs, used situationally) sit on Z and X; Arcane Intellect and the armor on Ctrl + 1 and Ctrl + 2. Flamestrike, teleports and portals stay in the spellbook.",
+    leorn = "Arcane mage, planned to level 40, with 1–4 kept for arcane spells. Dashed keys are kept free for what comes later. Drink and food on Shift + Z and Shift + X and bandages on Ctrl + Q are the best in the bags at /kb apply; run it again after conjuring a better rank. Amplify and Dampen Magic (group buffs, used situationally) sit on Z and X; Arcane Intellect on Ctrl + 1; the armors on F1 and F2 (Mage Armor, 34), one at a time like stances. Flamestrike, teleports and portals stay in the spellbook.",
     thorim = "Damage first while levelling, up to level 20. The layout is reworked at 20, when Call of the Elements and the other totem spells arrive. Stoneform (dwarf racial) gets a key then too. Cure Poison (16) and Tremor Totem (18) are placed by /kb apply once learned.",
   },
 
@@ -251,7 +250,7 @@ return {
 
   -- The buttons without keys, the same on every character. Action Bar 3 buttons 10-12 (Click 1-3), Action Bar 4 and
   -- Action Bar 5. Each slot: { what it is for, kind }. Kinds: prof, buff, coat,
-  -- travel, tool, extra, free. A free slot a character fills shows as extra. Free slots are never touched by /kb apply.
+  -- travel, tool, extra, fkey, free. A free slot a character fills shows as extra. Free slots are never touched by /kb apply.
   utility = {
     slots = {
       bar3 = {
@@ -278,8 +277,9 @@ return {
         { "Scroll for the main stat", "buff" },
         { "Buff food (Well Fed)", "buff" },
         { "Anti-Venom (First Aid)", "buff" },
-        { "Free", "free" }, { "Free", "free" }, { "Free", "free" },
-        { "Free", "free" }, { "Free", "free" }, { "Free", "free" },
+        { "Free", "free" }, { "Free", "free" },
+        { "F1: stance, form, aura or armor", "fkey" }, { "F2: stance, form, aura or armor", "fkey" },
+        { "F3: stance, form, aura or armor", "fkey" }, { "F4: stance, form, aura or armor", "fkey" },
       },
     },
     -- What each character gets is read from Config.lua by build.lua.

@@ -135,6 +135,10 @@ local function layoutBindings(k)
       B[#B + 1] = { key, bar.command .. i, labels[i] .. " = " .. bar.bindText .. " " .. i }
     end
   end
+  for i, key in ipairs(ns.FKEYS.keys) do
+    local n = ns.FKEYS.first + i - 1
+    B[#B + 1] = { key, ns.FKEYS.command .. n, key .. " = Action Bar 5 button " .. n }
+  end
   for _, b in ipairs(ns.SYSTEM) do B[#B + 1] = { b[1], b[2], b[3] } end
   return B
 end
@@ -484,7 +488,7 @@ local function barWarnings()
     say("|cffffcc00Action Bar 4 is hidden.|r Turn it on to see professions and travel.")
   end
   if MultiBarLeft and not MultiBarLeft:IsShown() then
-    say("|cffffcc00Action Bar 5 is hidden.|r Turn it on to see buffs and consumables.")
+    say("|cffffcc00Action Bar 5 is hidden.|r Turn it on to see buffs and consumables; F1-F4 need it too.")
   end
 end
 
@@ -541,6 +545,7 @@ local function preview()
     say("  " .. b[3] .. note)
   end
   say("Old keys on the main bar, Action Bar 2 and Ctrl+1-3 are cleared first, so 6-0 stop working.")
+  say("F1-F4 press Action Bar 5 buttons 9-12, no longer the game's targeting of yourself and your party.")
   if layout then
     for _, name in ipairs(sortedNames(layout.macros)) do
       local state = macroState(name, macroBody(layout.macros[name]))
