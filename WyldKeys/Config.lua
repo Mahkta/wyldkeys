@@ -351,13 +351,13 @@ ns.Config = {
   -- Warcraft Tavern's WoW Forever paladin leveling guide (abilities by level).
   ["Theorin"] = {
     keys = {
-      ["§"] = "Judgement",            -- 4; cast while running in
+      ["§"] = Empty(),                -- Judgement moved to Q
       ["1"] = "Holy Strike",          -- 6; on cooldown with Judgement
       ["2"] = "Seal of Righteousness", -- the main seal; Seal of Command (Ret talent, ~20) takes this key
       ["3"] = "Seal of the Crusader",
       ["4"] = "Holy Light",
       ["5"] = "Flash of Light",       -- 20
-      ["Q"] = Empty(),                -- Lay on Hands moved to Ctrl+1 (long cooldown)
+      ["Q"] = "Judgement",            -- 4; cast while running in, then on cooldown
       ["E"] = "Hammer of Justice",    -- 8; stun, also stops a cast (E interrupts on everyone)
       ["R"] = "Consecration",         -- 20; multi-target
       ["T"] = "Exorcism",             -- 20; ranged pull on undead and demons

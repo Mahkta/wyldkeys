@@ -157,7 +157,7 @@ return {
     },
     theorin = {
       ["Ctrl+2"] = "Mana potion, the best in the bags at /kb apply. Shares its cooldown with the healing potion on Shift + Q.",
-      ["§"] = "Judgement: cast while running in, then on cooldown with Holy Strike. Does not use up the seal.",
+      ["Q"] = "Judgement: cast while running in, then on cooldown with Holy Strike. Does not use up the seal.",
       ["2"] = "The main seal. Seal of Command (Retribution talent, about level 20) takes this key; Seal of Righteousness then moves to Shift + 2.",
       ["E"] = "Hammer of Justice stuns, which also stops a cast: E interrupts on every character.",
       ["T"] = "Exorcism (20): the ranged pull, on undead and demons only.",
