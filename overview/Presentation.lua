@@ -144,7 +144,7 @@ return {
   -- doesn't fit (for example stances on Ctrl keys).
   categories = {
     meagor = { ["Ctrl+2"] = "util", ["Ctrl+3"] = "def", ["Ctrl+4"] = "def", ["Ctrl+5"] = "big" },
-    galdorin = { ["Ctrl+3"] = "def" },
+    galdorin = { ["Ctrl+3"] = "def", ["Ctrl+4"] = "util" },
     leorn = { ["Ctrl+2"] = "def", ["Shift+R"] = "aoe" },
     theorin = { ["Ctrl+2"] = "def", ["Ctrl+1"] = "def", ["Ctrl+3"] = "def" },
     drealltar = { ["Ctrl+2"] = "def", ["Ctrl+1"] = "big", ["Ctrl+3"] = "def" },
@@ -222,7 +222,7 @@ return {
     ["drealltar-cat"] = "Cat Form (20): build with Claw, or Shred from behind; Rake and Rip bleed, Ferocious Bite finishes. Prowl on § switches to the prowl bar.",
     ["drealltar-prowl"] = "While prowling, this bar replaces the cat bar. Shift and Ctrl keys stay as on the normal bar.",
     ["drealltar-bear"] = "Bear Form (10), laid out like Galdorin's tanking keys: Demoralizing Roar on Q, Bash on the interrupt key E, Swipe on R, Growl on F.",
-    galdorin = "Tank layout, used in Defensive Stance. F1 (Arms) and F2 (Tank) switch stance and equipment set, and F3 is kept for Berserker Stance; see the Battle Stance view for the arms bar. Mocking Blow stays in the spellbook: it only works in Battle Stance, and he tanks in Defensive Stance.",
+    galdorin = "Tank layout, used in Defensive Stance. F1 (Arms) and F2 (Tank) switch stance and equipment set, and F3 is kept for Berserker Stance; see the Battle Stance view for the arms bar. Battle Stance only, behind Ctrl for their long cooldowns: Retaliation on Ctrl + 3, Mocking Blow on Ctrl + 4 (a taunt for when things go wrong in a group).",
     ["galdorin-battle"] = "Arms in Battle Stance with the two-hander. Only the main bar keys § 1–5 Q E R F T G change with the stance; Shift, Z, X and Ctrl keys stay as on the tank layout.",
     meagor = "Planned for the Subtlety Ambush build (Warcraft Tavern's rogue leveling guide): open with Ambush from stealth, build with Hemorrhage from 30, Ghostly Strike on cooldown for extra Ambushes. Dashed keys are kept free for what comes later. Finishers sit on 3 and 4 with their Shift partners (Rupture, Expose Armor); Kidney Shot, a stun finisher, goes on Shift + F at 30. Death Mark, the last Subtlety talent (about level 40), goes on Shift + 2 for burst in combat with Slice and Dice; Preparation, used before a fight, goes on Ctrl + 5. Long cooldowns sit behind Ctrl: Evasion on Ctrl + 3, Vanish on Ctrl + 4. Racials: Escape Artist on Shift + 1, Eureka! on Shift + R. Stealth switches to the stealth bar automatically; see the stealth view.",
     ["meagor-stealth"] = "In stealth, the stealth bar replaces the main bar keys § 1–5 Q E R F T G. Shift and Ctrl keys stay as on the normal bar.",
