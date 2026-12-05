@@ -208,9 +208,44 @@ local function pickupBookItem(e)
   return GetCursorInfo() ~= nil
 end
 
+-- The player's spellbook: the last (highest rank) active spell with this name,
+-- as { slot, bank }. Used when the spell looked up by name cannot be picked up
+-- (WoW Forever gives some spells new IDs, e.g. Charge rank 2).
+local function inSpellbook(name)
+  local bank = (Enum and Enum.SpellBookSpellBank and Enum.SpellBookSpellBank.Player) or BOOKTYPE_SPELL or "spell"
+  local total = 0
+  if C_SpellBook and C_SpellBook.GetNumSpellBookSkillLines and C_SpellBook.GetSpellBookSkillLineInfo then
+    for i = 1, C_SpellBook.GetNumSpellBookSkillLines() do
+      local info = C_SpellBook.GetSpellBookSkillLineInfo(i)
+      if info then total = math.max(total, (info.itemIndexOffset or 0) + (info.numSpellBookItems or 0)) end
+    end
+  elseif GetNumSpellTabs and GetSpellTabInfo then
+    for i = 1, GetNumSpellTabs() do
+      local _, _, offset, num = GetSpellTabInfo(i)
+      total = math.max(total, (offset or 0) + (num or 0))
+    end
+  end
+  local found
+  for slot = 1, total do
+    local n
+    if C_SpellBook and C_SpellBook.GetSpellBookItemName then
+      n = C_SpellBook.GetSpellBookItemName(slot, bank)
+    elseif GetSpellBookItemName then
+      n = GetSpellBookItemName(slot, bank)
+    end
+    if n == name then
+      local passive = (C_SpellBook and C_SpellBook.IsSpellBookItemPassive and C_SpellBook.IsSpellBookItemPassive(slot, bank))
+        or (IsPassiveSpell and not C_SpellBook and IsPassiveSpell(slot, bank))
+      if not passive then found = { slot = slot, bank = bank } end
+    end
+  end
+  return found
+end
+
 local function knownSpell(name)
   if inProfessionBook(name) then return true end
-  return C_Spell and C_Spell.GetSpellInfo and C_Spell.GetSpellInfo(name) ~= nil
+  if C_Spell and C_Spell.GetSpellInfo and C_Spell.GetSpellInfo(name) ~= nil then return true end
+  return inSpellbook(name) ~= nil
 end
 
 local function pickupSpell(name)
@@ -227,7 +262,10 @@ local function pickupSpell(name)
   elseif PickupSpell then
     PickupSpell(id or name)
   end
-  return GetCursorInfo() ~= nil
+  if GetCursorInfo() ~= nil then return true end
+  -- The ID behind the name was not the one in the spellbook: take it from there.
+  local entry = inSpellbook(name)
+  return entry ~= nil and pickupBookItem(entry)
 end
 
 local function itemInfoInstant(id)

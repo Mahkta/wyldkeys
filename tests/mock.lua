@@ -71,10 +71,13 @@ C_Item.GetItemSpell=function(id) return C_Item_GetItemSpell and C_Item_GetItemSp
 -- spell looked up by name would be another spell. Book slots 40-44.
 if CHAR=="Galdorin" then
   Enum={SpellBookSpellBank={Player=0}}
-  local book={[40]="Blacksmithing",[41]="Mining",[42]="Smelting",[43]="Cooking",[44]="Fishing"}
+  -- Charge is not found by name (WoW Forever gives it a new ID), only in the spellbook.
+  known.Charge=nil
+  local book={[1]="Charge",[40]="Blacksmithing",[41]="Mining",[42]="Smelting",[43]="Cooking",[44]="Fishing"}
   function GetProfessions() return 1,2,nil,4,5 end
   function GetProfessionInfo(i) local t={[1]={"Blacksmithing",1,0},[2]={"Mining",2,1},[4]={"Fishing",1,4},[5]={"Cooking",1,3}} local e=t[i] return e[1],"icon",1,75,e[2],39+e[3] end
-  C_SpellBook={GetSpellBookItemName=function(slot,bank) return bank==0 and book[slot] end, PickupSpellBookItem=function(slot,bank) if book[slot] then cursor={"book",slot} end end}
+  C_SpellBook={GetSpellBookItemName=function(slot,bank) return bank==0 and book[slot] end, PickupSpellBookItem=function(slot,bank) if book[slot] then cursor={"book",slot} end end,
+    GetNumSpellBookSkillLines=function() return 1 end, GetSpellBookSkillLineInfo=function() return {itemIndexOffset=0,numSpellBookItems=44} end}
 end
 local bag={[0]={1178,4360,118,2455},[1]={4370,858}}
 if CHAR=="Galdorin" then bag={[0]={2455,4360,3241}} end -- no healing potion; a mana potion he should not get
