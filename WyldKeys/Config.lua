@@ -126,7 +126,6 @@ ns.Config = {
       ["F1"] = Macro("WK Arms", "Arms: Battle Stance and Arms set"),
       ["F2"] = Macro("WK Tank", "Tank: Defensive Stance and Tanking set"),
       ["Ctrl+3"] = "Retaliation",     -- Battle Stance only; 30 min cooldown, so behind Ctrl
-      ["Ctrl+4"] = "Mocking Blow",    -- Battle Stance only; taunt for when things go wrong in groups; 2 min cooldown
       ["Shift+Z"] = BEST_FOOD,
       ["Ctrl+Q"] = BEST_BANDAGE,
       -- Bars without keys (shared slots in Layout.lua)
@@ -150,7 +149,8 @@ ns.Config = {
       ["R"] = "Cleave",
       ["F"] = "Hamstring",
       ["T"] = PULL,
-      ["G"] = Empty(),                -- Retaliation moved to Ctrl+3 (long cooldown)
+      ["G"] = "Mocking Blow",         -- taunt for when things go wrong in groups; 2 min cooldown, an exception
+                                      -- to the Shift/Ctrl rule: G is easy to reach but seldom hit by mistake
     },
     defensive = "keys",
     -- Stance and gear switch with the equipment sets made in the game's
