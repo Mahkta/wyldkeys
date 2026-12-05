@@ -105,7 +105,7 @@ local function buildView(view, title, keys, isBonus, parent)
   currentView = view
   local out = { n = title, base = {}, shift = {}, ctrl = {}, note = P.notes[view], parent = parent }
   for label, entry in pairs(keys) do
-    if not label:match("^Click") and not label:match("^Bar ") then
+    if not label:match("^Click") and not label:match("^Bar ") and not (type(entry) == "table" and entry.empty) then
       if not ns.KEYS[label] then error(view .. ": unknown key " .. label) end
       local layer, key = keyOf(label)
       out[layer][key] = entryFor(abilityName(entry), layer, key, label)

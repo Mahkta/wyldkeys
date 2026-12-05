@@ -99,6 +99,7 @@ function GetCursorInfo() return cursor and cursor[1] end
 function ClearCursor() cursor=nil end
 function PlaceAction(s) local old=bars[s]; bars[s]=cursor; cursor=old end
 function PickupAction(s) cursor=bars[s]; bars[s]=nil end
+function HasAction(s) return bars[s]~=nil end
 function GetActionInfo(s) local a=bars[s]; if a then return a[1],a[2] end end
 function UnitName() return CHAR end
 function time() return 1 end

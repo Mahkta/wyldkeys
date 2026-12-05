@@ -109,6 +109,8 @@ function ns.Item(id, name) return { item = id, name = name } end
 function ns.Macro(name, label) return { macro = name, label = label } end
 -- The first of several spells the character knows, e.g. First("Smelting", "Mining").
 function ns.First(...) return { any = { ... } } end
+-- Empties the button at /kb apply: for a key whose ability moved elsewhere.
+function ns.Empty() return { empty = true } end
 -- The best item of a kind in the bags at /kb apply (kinds: see MATCH in Core.lua).
 function ns.Best(kind) return { best = kind } end
 

@@ -56,11 +56,11 @@
 |cff66ccffWyldKeys:|r   Main bar, 3: Seal of the Crusader
 |cff66ccffWyldKeys:|r   Main bar, 4: Holy Light  (replaces spell1752)
 |cff66ccffWyldKeys:|r   Main bar, 5: Flash of Light
-|cff66ccffWyldKeys:|r   Main bar, Q: Lay on Hands
+|cff66ccffWyldKeys:|r   Main bar, Q: emptied
 |cff66ccffWyldKeys:|r   Main bar, E: Hammer of Justice
 |cff66ccffWyldKeys:|r   Main bar, R: Consecration
 |cff66ccffWyldKeys:|r   Main bar, T: Exorcism
-|cff66ccffWyldKeys:|r   Main bar, G: Blessing of Protection
+|cff66ccffWyldKeys:|r   Main bar, G: emptied
 |cff66ccffWyldKeys:|r   Action Bar 2, Shift+1: Will to Survive
 |cff66ccffWyldKeys:|r   Action Bar 2, Shift+3: Seal of Fury
 |cff66ccffWyldKeys:|r   Action Bar 2, Shift+4: Hammer of Wrath
@@ -72,7 +72,9 @@
 |cff66ccffWyldKeys:|r   Action Bar 2, Shift+§: Blessing of Freedom  (replaces Item117)
 |cff66ccffWyldKeys:|r   Action Bar 2, Z: Blessing of Might
 |cff66ccffWyldKeys:|r   Action Bar 2, X: Blessing of Wisdom
+|cff66ccffWyldKeys:|r   Action Bar 3, Ctrl+1: Lay on Hands
 |cff66ccffWyldKeys:|r   Action Bar 3, Ctrl+2: best mana potion in your bags (Minor Mana Potion)
+|cff66ccffWyldKeys:|r   Action Bar 3, Ctrl+3: Blessing of Protection
 |cff66ccffWyldKeys:|r   Action Bar 3, Shift+Z: best drink in your bags (none found)
 |cff66ccffWyldKeys:|r   Action Bar 3, Shift+X: best food in your bags (none found)
 |cff66ccffWyldKeys:|r   Action Bar 3, Ctrl+5: Redemption
@@ -119,7 +121,7 @@
 |cff66ccffWyldKeys:|r Macro WK Preview created.
 [mock] CreateMacro WK Reload per=true
 |cff66ccffWyldKeys:|r Macro WK Reload created.
-|cff66ccffWyldKeys:|r Abilities placed: 24 of 53.
+|cff66ccffWyldKeys:|r Abilities placed: 26 of 55.
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Flash of Light (Main bar, 5)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Consecration (Main bar, R)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Exorcism (Main bar, T)
@@ -197,11 +199,11 @@
 |cff66ccffWyldKeys:|r   Main bar, 3: Seal of the Crusader
 |cff66ccffWyldKeys:|r   Main bar, 4: Holy Light
 |cff66ccffWyldKeys:|r   Main bar, 5: Flash of Light
-|cff66ccffWyldKeys:|r   Main bar, Q: Lay on Hands
+|cff66ccffWyldKeys:|r   Main bar, Q: emptied
 |cff66ccffWyldKeys:|r   Main bar, E: Hammer of Justice
 |cff66ccffWyldKeys:|r   Main bar, R: Consecration
 |cff66ccffWyldKeys:|r   Main bar, T: Exorcism
-|cff66ccffWyldKeys:|r   Main bar, G: Blessing of Protection
+|cff66ccffWyldKeys:|r   Main bar, G: emptied
 |cff66ccffWyldKeys:|r   Action Bar 2, Shift+1: Will to Survive
 |cff66ccffWyldKeys:|r   Action Bar 2, Shift+3: Seal of Fury
 |cff66ccffWyldKeys:|r   Action Bar 2, Shift+4: Hammer of Wrath
@@ -213,7 +215,9 @@
 |cff66ccffWyldKeys:|r   Action Bar 2, Shift+§: Blessing of Freedom  (replaces Item117)
 |cff66ccffWyldKeys:|r   Action Bar 2, Z: Blessing of Might
 |cff66ccffWyldKeys:|r   Action Bar 2, X: Blessing of Wisdom
+|cff66ccffWyldKeys:|r   Action Bar 3, Ctrl+1: Lay on Hands
 |cff66ccffWyldKeys:|r   Action Bar 3, Ctrl+2: best mana potion in your bags (Minor Mana Potion)
+|cff66ccffWyldKeys:|r   Action Bar 3, Ctrl+3: Blessing of Protection
 |cff66ccffWyldKeys:|r   Action Bar 3, Shift+Z: best drink in your bags (none found)
 |cff66ccffWyldKeys:|r   Action Bar 3, Shift+X: best food in your bags (none found)
 |cff66ccffWyldKeys:|r   Action Bar 3, Ctrl+5: Redemption
@@ -246,7 +250,7 @@
 |cff66ccffWyldKeys:|r   Action Bar 5, F4 (button 12): Righteous Fury
 |cff66ccffWyldKeys:|r Bindings will be saved for every character that uses account-wide bindings.
 1=ACTIONBUTTON2 2=ACTIONBUTTON3 3=ACTIONBUTTON4 4=ACTIONBUTTON5 5=ACTIONBUTTON6 BUTTON3=TOGGLEAUTORUN BUTTON4=TOGGLEAUTORUN CTRL-1=MULTIACTIONBAR2BUTTON1 CTRL-2=MULTIACTIONBAR2BUTTON2 CTRL-3=MULTIACTIONBAR2BUTTON3 CTRL-4=MULTIACTIONBAR2BUTTON4 CTRL-5=MULTIACTIONBAR2BUTTON7 CTRL-Q=MULTIACTIONBAR2BUTTON8 CTRL-R=REPLY CTRL-X=SITORSTAND CTRL-Z=TOGGLESHEATH E=ACTIONBUTTON8 F1=MULTIACTIONBAR4BUTTON9 F2=MULTIACTIONBAR4BUTTON10 F3=MULTIACTIONBAR4BUTTON11 F4=MULTIACTIONBAR4BUTTON12 F8=MOVEBACKWARD F=ACTIONBUTTON10 G=ACTIONBUTTON12 Q=ACTIONBUTTON7 R=ACTIONBUTTON9 S=MOVEBACKWARD SHIFT-1=MULTIACTIONBAR1BUTTON1 SHIFT-2=MULTIACTIONBAR1BUTTON2 SHIFT-3=MULTIACTIONBAR1BUTTON3 SHIFT-4=MULTIACTIONBAR1BUTTON4 SHIFT-5=MULTIACTIONBAR1BUTTON5 SHIFT-E=MULTIACTIONBAR1BUTTON7 SHIFT-F=MULTIACTIONBAR1BUTTON9 SHIFT-Q=MULTIACTIONBAR1BUTTON6 SHIFT-R=MULTIACTIONBAR1BUTTON8 SHIFT-SPACE=MULTIACTIONBAR2BUTTON9 SHIFT-X=MULTIACTIONBAR2BUTTON6 SHIFT-Z=MULTIACTIONBAR2BUTTON5 SHIFT-§=MULTIACTIONBAR1BUTTON10 T=ACTIONBUTTON11 X=MULTIACTIONBAR1BUTTON12 Z=MULTIACTIONBAR1BUTTON11 §=ACTIONBUTTON1
-12:spell1022 1:spell20271 2:spell679 32:macro124 33:macro123 34:macro121 35:item6948 39:item2455 3:spell20287 45:spell10290 48:spell25780 4:spell21082 50:item2455 57:spell498 58:macro122 5:spell639 61:spell1259718 63:spell1311649 66:item858 68:spell20600 69:spell1152 70:item117 71:spell19740 7:spell633 8:spell853
+1:spell20271 2:spell679 32:macro124 33:macro123 34:macro121 35:item6948 39:item2455 3:spell20287 45:spell10290 48:spell25780 49:spell633 4:spell21082 50:item2455 51:spell1022 57:spell498 58:macro122 5:spell639 61:spell1259718 63:spell1311649 66:item858 68:spell20600 69:spell1152 70:item117 71:spell19740 8:spell853
 ---- restore
 |cff66ccffWyldKeys:|r Keys and bars put back as they were before /kb apply.
 |cff66ccffWyldKeys:|r |cffffcc00Could not put back action slots:|r 5 (mounts, pets or similar). Drag those back by hand.

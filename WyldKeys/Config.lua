@@ -46,6 +46,8 @@
 --   BEST_BANDAGE                   the best bandage in the bags at /kb apply
 --
 -- The same on every character:
+--   Abilities with a cooldown over 1 minute go behind Shift or Ctrl, never on
+--   an unmodified key that is easy to hit by mistake
 --   F1-F4      stances, forms or auras (warrior stances, druid forms, paladin
 --              auras, mage armors); a healer can keep targeting there instead
 --   Ctrl+1-5   long buffs and out-of-combat spells; casters: mana potion on Ctrl+2
@@ -55,6 +57,7 @@
 --   Item(id, "Name")               one item, by item ID
 --   First("A", "B")                the first of these spells the character knows
 --   Best("kind")                   the best item of a kind in the bags at /kb apply
+--   Empty()                        empties the button (an ability moved off this key)
 --   Macro("Name", "label")         a macro by name; the label is for the overview only
 --
 -- Macros, optional:
@@ -67,7 +70,7 @@
 local addonName, ns = ...
 local BEST_BOMB, BEST_POTION, Item, Macro = ns.BEST_BOMB, ns.BEST_POTION, ns.Item, ns.Macro
 local BEST_DRINK, BEST_FOOD, BEST_BANDAGE = ns.BEST_DRINK, ns.BEST_FOOD, ns.BEST_BANDAGE
-local First, Best = ns.First, ns.Best
+local First, Best, Empty = ns.First, ns.Best, ns.Empty
 
 -- T fires the ranged weapon equipped, for every character that can use one.
 -- Each of them lists PULL_MACRO under macros (the game keeps macros per character).
@@ -354,11 +357,11 @@ ns.Config = {
       ["3"] = "Seal of the Crusader",
       ["4"] = "Holy Light",
       ["5"] = "Flash of Light",       -- 20
-      ["Q"] = "Lay on Hands",         -- 10; the emergency button
+      ["Q"] = Empty(),                -- Lay on Hands moved to Ctrl+1 (long cooldown)
       ["E"] = "Hammer of Justice",    -- 8; stun, also stops a cast (E interrupts on everyone)
       ["R"] = "Consecration",         -- 20; multi-target
       ["T"] = "Exorcism",             -- 20; ranged pull on undead and demons
-      ["G"] = "Blessing of Protection", -- 10
+      ["G"] = Empty(),                -- Blessing of Protection moved to Ctrl+3 (long cooldown)
       ["Shift+1"] = "Will to Survive", -- human racial: breaks stuns, like Escape Artist on Meagor
       ["Shift+3"] = "Seal of Fury",   -- 10; the tank seal, its Judgement taunts
       ["Shift+4"] = "Hammer of Wrath", -- 44; execute, as Execute on Galdorin's Shift+4
@@ -375,6 +378,8 @@ ns.Config = {
       ["F3"] = "Concentration Aura", -- 22
       ["F4"] = "Righteous Fury",  -- threat, for tanking with a shield
       ["Ctrl+5"] = "Redemption",      -- 12 (class quest)
+      ["Ctrl+1"] = "Lay on Hands",    -- 10; 1 h cooldown, so behind Ctrl
+      ["Ctrl+3"] = "Blessing of Protection", -- 10; 5 min cooldown, so behind Ctrl
       ["Ctrl+2"] = Best("mana"),        -- mana potion; shares the cooldown with Shift+Q
       ["Shift+Z"] = BEST_DRINK,
       ["Shift+X"] = BEST_FOOD,

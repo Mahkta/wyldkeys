@@ -364,6 +364,7 @@ end
 
 -- Name of a layout entry for messages.
 local function entryName(entry)
+  if type(entry) == "table" and entry.empty then return "emptied" end
   if type(entry) == "table" and entry.any then return firstKnown(entry) or table.concat(entry.any, " or ") end
   if type(entry) == "table" and entry.macro then return "macro " .. entry.macro end
   if type(entry) == "table" and entry.item then return entry.name or itemName(entry.item) or ("item " .. entry.item) end
@@ -610,7 +611,11 @@ local function apply()
     ensureMacros(layout.macros)
     local missing, empty = {}, {}
     for _, p in ipairs(plan) do
-      if pickupEntry(p.spell) then
+      if type(p.spell) == "table" and p.spell.empty then
+        -- An ability moved away from this key: take it off the button.
+        ClearCursor()
+        if HasAction(p.slot) then PickupAction(p.slot) ClearCursor() end
+      elseif pickupEntry(p.spell) then
         PlaceAction(p.slot)
         ClearCursor()
       elseif p.std or (type(p.spell) == "table" and p.spell.best and p.where:find("^Action Bar [45]")) then
