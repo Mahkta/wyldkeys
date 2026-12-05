@@ -53,6 +53,7 @@
 |cff66ccffWyldKeys:|r   Macro WK Pull: will be created
 |cff66ccffWyldKeys:|r   Macro WK Reload: will be created
 |cff66ccffWyldKeys:|r   Main bar, 1: Arcane Missiles
+|cff66ccffWyldKeys:|r   Main bar, 4: emptied (now spell1752)
 |cff66ccffWyldKeys:|r   Main bar, 5: Frostbolt
 |cff66ccffWyldKeys:|r   Main bar, Q: Fire Blast
 |cff66ccffWyldKeys:|r   Main bar, R: Arcane Explosion
@@ -110,17 +111,18 @@
 |cff66ccffWyldKeys:|r Macro WK Pull created.
 [mock] CreateMacro WK Reload per=true
 |cff66ccffWyldKeys:|r Macro WK Reload created.
-|cff66ccffWyldKeys:|r Abilities placed: 23 of 38.
-|cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Arcane Explosion (Main bar, R)
-|cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Flamestrike (Action Bar 2, Shift+R)
-|cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Dampen Magic (Action Bar 2, X)
-|cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r best mana potion in your bags (none found) (Action Bar 3, Ctrl+2)
-|cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Slow Fall (Action Bar 3, Ctrl+5)
-|cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Tailoring (Action Bar 4, button 1)
-|cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Enchanting (Action Bar 4, button 2)
-|cff66ccffWyldKeys:|r |cffffcc00Not learned or not found:|r Disenchant (Action Bar 4, button 3)
-|cff66ccffWyldKeys:|r Not learned or none in the bags, so those buttons are left as they were: Cooking, First Aid, Fishing, Intellect elixir, mana potion, Scroll of Intellect, Anti-Venom.
-|cff66ccffWyldKeys:|r Left as it was: main bar 4 has spell1752.
+|cff66ccffWyldKeys:|r Abilities placed: 23 of 38. Buttons emptied: 1.
+|cff66ccffWyldKeys:|r |cffffcc00Not learned yet or not found:|r Arcane Explosion (Main bar, R, emptied until then)
+|cff66ccffWyldKeys:|r |cffffcc00Not learned yet or not found:|r Flamestrike (Action Bar 2, Shift+R, emptied until then)
+|cff66ccffWyldKeys:|r |cffffcc00Not learned yet or not found:|r Dampen Magic (Action Bar 2, X, emptied until then)
+|cff66ccffWyldKeys:|r |cffffcc00Not learned yet or not found:|r Slow Fall (Action Bar 3, Ctrl+5, emptied until then)
+|cff66ccffWyldKeys:|r |cffffcc00Not learned yet or not found:|r Tailoring (Action Bar 4, button 1)
+|cff66ccffWyldKeys:|r |cffffcc00Not learned yet or not found:|r Enchanting (Action Bar 4, button 2)
+|cff66ccffWyldKeys:|r |cffffcc00Not learned yet or not found:|r Disenchant (Action Bar 4, button 3)
+|cff66ccffWyldKeys:|r |cffffcc00Not learned yet or not found:|r Cooking (Action Bar 4, button 5)
+|cff66ccffWyldKeys:|r |cffffcc00Not learned yet or not found:|r First Aid (Action Bar 4, button 6)
+|cff66ccffWyldKeys:|r |cffffcc00Not learned yet or not found:|r Fishing (Action Bar 4, button 7)
+|cff66ccffWyldKeys:|r None in the bags, so those buttons keep the old item: mana potion, Intellect elixir, mana potion, Scroll of Intellect, Anti-Venom.
 ---- preview again
 |cff66ccffWyldKeys:|r Preview. Nothing is changed.
 |cff66ccffWyldKeys:|r   § = main bar button 1
@@ -212,8 +214,9 @@
 |cff66ccffWyldKeys:|r   Action Bar 5, F1 (button 9): Frost Armor
 |cff66ccffWyldKeys:|r Bindings will be saved for every character that uses account-wide bindings.
 1=ACTIONBUTTON2 2=ACTIONBUTTON3 3=ACTIONBUTTON4 4=ACTIONBUTTON5 5=ACTIONBUTTON6 BUTTON3=TOGGLEAUTORUN BUTTON4=TOGGLEAUTORUN CTRL-1=MULTIACTIONBAR2BUTTON1 CTRL-2=MULTIACTIONBAR2BUTTON2 CTRL-3=MULTIACTIONBAR2BUTTON3 CTRL-4=MULTIACTIONBAR2BUTTON4 CTRL-5=MULTIACTIONBAR2BUTTON7 CTRL-Q=MULTIACTIONBAR2BUTTON8 CTRL-R=REPLY CTRL-X=SITORSTAND CTRL-Z=TOGGLESHEATH E=ACTIONBUTTON8 F1=MULTIACTIONBAR4BUTTON9 F2=MULTIACTIONBAR4BUTTON10 F3=MULTIACTIONBAR4BUTTON11 F4=MULTIACTIONBAR4BUTTON12 F8=MOVEBACKWARD F=ACTIONBUTTON10 G=ACTIONBUTTON12 Q=ACTIONBUTTON7 R=ACTIONBUTTON9 S=MOVEBACKWARD SHIFT-1=MULTIACTIONBAR1BUTTON1 SHIFT-2=MULTIACTIONBAR1BUTTON2 SHIFT-3=MULTIACTIONBAR1BUTTON3 SHIFT-4=MULTIACTIONBAR1BUTTON4 SHIFT-5=MULTIACTIONBAR1BUTTON5 SHIFT-E=MULTIACTIONBAR1BUTTON7 SHIFT-F=MULTIACTIONBAR1BUTTON9 SHIFT-Q=MULTIACTIONBAR1BUTTON6 SHIFT-R=MULTIACTIONBAR1BUTTON8 SHIFT-SPACE=MULTIACTIONBAR2BUTTON9 SHIFT-X=MULTIACTIONBAR2BUTTON6 SHIFT-Z=MULTIACTIONBAR2BUTTON5 SHIFT-§=MULTIACTIONBAR1BUTTON10 T=ACTIONBUTTON11 X=MULTIACTIONBAR1BUTTON12 Z=MULTIACTIONBAR1BUTTON11 §=ACTIONBUTTON1
-10:spell118 11:macro125 12:spell122 2:spell5143 32:macro126 33:macro124 34:macro121 35:item6948 38:item5997 41:item2680 45:spell168 49:spell1459 51:macro122 52:spell900002 53:item2288 54:item1113 56:item2581 58:macro123 5:spell1752 62:spell133 66:item118 6:spell116 70:spell900001 7:spell2136
+10:spell118 11:macro125 12:spell122 2:spell5143 32:macro126 33:macro124 34:macro121 35:item6948 38:item5997 41:item2680 45:spell168 49:spell1459 51:macro122 52:spell900002 53:item2288 54:item1113 56:item2581 58:macro123 62:spell133 66:item118 6:spell116 70:spell900001 7:spell2136
 ---- restore
 |cff66ccffWyldKeys:|r Keys and bars put back as they were before /kb apply.
+|cff66ccffWyldKeys:|r |cffffcc00Could not put back action slots:|r 5 (mounts, pets or similar). Drag those back by hand.
 0=ACTIONBUTTON10 1=ACTIONBUTTON1 2=ACTIONBUTTON2 6=ACTIONBUTTON6 BUTTON4=TOGGLEAUTORUN F1=MULTIACTIONBAR4BUTTON9 F2=MULTIACTIONBAR4BUTTON10 F3=MULTIACTIONBAR4BUTTON11 F4=MULTIACTIONBAR4BUTTON12 F8=MOVEBACKWARD F9=MULTIACTIONBAR2BUTTON12 Q=TURNLEFT R=REPLY S=MOVEBACKWARD X=SITORSTAND Z=TOGGLESHEATH
-5:spell1752 70:item117
+70:item117

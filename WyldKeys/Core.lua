@@ -441,28 +441,37 @@ local function placeRecord(slot, rec)
 end
 
 -- Builds the list of { slot, spell, where } for this character.
+local EMPTY = { empty = true }
+
+-- What /kb apply puts on each button. Keyed buttons (main bar and the stance,
+-- stealth and form bars the layout defines, Action Bar 2, Action Bar 3's keyed
+-- buttons, F1-F4) the layout leaves free are emptied: auto = true. Buttons
+-- without keys (Click 1-3, Action Bar 4-5 apart from F1-F4) are only touched
+-- where the layout puts something.
 local function placements(layout)
   local P = {}
-  local function add(list, slotFn, labels, barName, section)
+  local function add(list, slotFn, labels, barName, section, keyedFrom, keyedTo)
     for i = 1, 12 do
       local spell = list and list[i]
-      if spell then
-        P[#P + 1] = { slot = slotFn(i), spell = spell, where = barName .. ", " .. (labels[i] or ("button " .. i)),
+      local keyed = keyedFrom and i >= keyedFrom and i <= keyedTo
+      if spell or keyed then
+        P[#P + 1] = { slot = slotFn(i), spell = spell or EMPTY, auto = not spell, keyed = keyed,
+                      where = barName .. ", " .. (labels[i] or ("button " .. i)),
                       std = section and layout.std and layout.std[section .. i] }
       end
     end
   end
-  add(layout.main, slotMain, MAIN_KEYS, ns.MAIN.barText)
+  add(layout.main, slotMain, MAIN_KEYS, ns.MAIN.barText, nil, 1, 12)
   local bonusBars = {}
   for n in pairs(layout.bonus or {}) do bonusBars[#bonusBars + 1] = n end
   table.sort(bonusBars)
   for _, n in ipairs(bonusBars) do
-    add(layout.bonus[n], function(i) return slotBonus(n, i) end, MAIN_KEYS, "Stance/stealth bar " .. n)
+    add(layout.bonus[n], function(i) return slotBonus(n, i) end, MAIN_KEYS, "Stance/stealth bar " .. n, nil, 1, 12)
   end
-  add(layout.shift, slotShift, SHIFT_KEYS, ns.SHIFT.barText)
-  add(layout.ctrl, slotCtrl, CTRL_KEYS, ns.CTRL.barText)
+  add(layout.shift, slotShift, SHIFT_KEYS, ns.SHIFT.barText, nil, 1, #ns.SHIFT.binds)
+  add(layout.ctrl, slotCtrl, CTRL_KEYS, ns.CTRL.barText, nil, 1, #ns.CTRL.binds)
   add(layout.bar4, slotBar4, BAR4_KEYS, ns.BAR4.barText, "bar4")
-  add(layout.bar5, slotBar5, BAR5_KEYS, ns.BAR5.barText, "bar5")
+  add(layout.bar5, slotBar5, BAR5_KEYS, ns.BAR5.barText, "bar5", ns.FKEYS.first, ns.FKEYS.first + #ns.FKEYS.keys - 1)
   return P
 end
 
@@ -554,8 +563,12 @@ local function preview()
     end
     for _, p in ipairs(placements(layout)) do
       local cur = actionName(actionRecord(p.slot))
-      local name = entryName(p.spell)
-      say("  " .. p.where .. ": " .. name .. (cur and cur ~= p.spell and not name:find(cur, 1, true) and ("  (replaces " .. cur .. ")") or ""))
+      if p.spell.empty then
+        if cur then say("  " .. p.where .. ": emptied (now " .. cur .. ")") end
+      else
+        local name = entryName(p.spell)
+        say("  " .. p.where .. ": " .. name .. (cur and cur ~= p.spell and not name:find(cur, 1, true) and ("  (replaces " .. cur .. ")") or ""))
+      end
     end
   else
     say("No abilities are placed for this character, only keys.")
@@ -609,32 +622,35 @@ local function apply()
   -- Abilities
   if layout then
     ensureMacros(layout.macros)
-    local missing, empty = {}, {}
+    local missing, empty, cleared, placed, wanted = {}, {}, 0, 0, 0
+    local function clear(slot)
+      ClearCursor()
+      if HasAction(slot) then PickupAction(slot) ClearCursor() cleared = cleared + 1 end
+    end
     for _, p in ipairs(plan) do
-      if type(p.spell) == "table" and p.spell.empty then
-        -- An ability moved away from this key: take it off the button.
-        ClearCursor()
-        if HasAction(p.slot) then PickupAction(p.slot) ClearCursor() end
-      elseif pickupEntry(p.spell) then
-        PlaceAction(p.slot)
-        ClearCursor()
-      elseif p.std or (type(p.spell) == "table" and p.spell.best and p.where:find("^Action Bar [45]")) then
-        local e = p.spell
-        empty[#empty + 1] = (type(e) == "table" and e.best and LABEL[e.best]) or entryName(e)
+      local e = p.spell
+      if type(e) == "table" and e.empty then
+        -- Free in the layout, or an ability moved away from this key.
+        clear(p.slot)
       else
-        missing[#missing + 1] = entryName(p.spell) .. " (" .. p.where .. ")"
+        wanted = wanted + 1
+        if pickupEntry(e) then
+          PlaceAction(p.slot)
+          ClearCursor()
+          placed = placed + 1
+        elseif type(e) == "table" and e.best and (p.std or p.keyed or p.where:find("^Action Bar [45]")) then
+          -- None in the bags: keep the old item, it works again once bought.
+          empty[#empty + 1] = LABEL[e.best] or entryName(e)
+        else
+          missing[#missing + 1] = entryName(e) .. " (" .. p.where .. (p.keyed and ", emptied until then" or "") .. ")"
+          if p.keyed then clear(p.slot) end
+        end
       end
     end
     ClearCursor()
-    say("Abilities placed: " .. (#plan - #missing - #empty) .. " of " .. #plan .. ".")
-    for _, m in ipairs(missing) do say("|cffffcc00Not learned or not found:|r " .. m) end
-    if #empty > 0 then say("Not learned or none in the bags, so those buttons are left as they were: " .. table.concat(empty, ", ") .. ".") end
-    for i = 1, 12 do
-      if not layout.main[i] then
-        local cur = actionName(actionRecord(slotMain(i)))
-        if cur then say("Left as it was: main bar " .. MAIN_KEYS[i] .. " has " .. cur .. ".") end
-      end
-    end
+    say("Abilities placed: " .. placed .. " of " .. wanted .. "." .. (cleared > 0 and (" Buttons emptied: " .. cleared .. ".") or ""))
+    for _, m in ipairs(missing) do say("|cffffcc00Not learned yet or not found:|r " .. m) end
+    if #empty > 0 then say("None in the bags, so those buttons keep the old item: " .. table.concat(empty, ", ") .. ".") end
     local has = {}
     for _, p in ipairs(plan) do
       if type(p.spell) == "table" and p.spell.best then has[p.spell.best] = true end
