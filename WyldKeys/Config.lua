@@ -125,6 +125,7 @@ ns.Config = {
       -- Stances on Ctrl+1-3 (Berserker Stance at 30 gets Ctrl+3).
       ["F1"] = Macro("WK Arms", "Arms: Battle Stance and Arms set"),
       ["F2"] = Macro("WK Tank", "Tank: Defensive Stance and Tanking set"),
+      ["Ctrl+3"] = "Retaliation",     -- Battle Stance only; 30 min cooldown, so behind Ctrl
       ["Shift+Z"] = BEST_FOOD,
       ["Ctrl+Q"] = BEST_BANDAGE,
       -- Bars without keys (shared slots in Layout.lua)
@@ -148,7 +149,7 @@ ns.Config = {
       ["R"] = "Cleave",
       ["F"] = "Hamstring",
       ["T"] = PULL,
-      ["G"] = "Retaliation",
+      ["G"] = Empty(),                -- Retaliation moved to Ctrl+3 (long cooldown)
     },
     defensive = "keys",
     -- Stance and gear switch with the equipment sets made in the game's
@@ -184,12 +185,12 @@ ns.Config = {
       ["3"] = "Eviscerate",
       ["4"] = "Slice and Dice",
       ["5"] = "Gouge",
-      ["Q"] = "Evasion",
+      ["Q"] = Empty(),                -- Evasion moved to Ctrl+3 (long cooldown)
       ["E"] = "Kick",
       ["R"] = BEST_BOMB,
       ["T"] = PULL,
       ["F"] = "Ghostly Strike",       -- Subtlety talent (25); on cooldown
-      ["G"] = "Vanish",               -- level 22
+      ["G"] = Empty(),                -- Vanish moved to Ctrl+4 (long cooldown)
       ["Shift+1"] = "Escape Artist",  -- gnome racial: breaks roots and snares, beside Sprint
       ["Shift+3"] = "Rupture",        -- bleed finisher, beside Eviscerate
       ["Shift+4"] = "Expose Armor",   -- level 14; finisher, beside Slice and Dice
@@ -215,13 +216,15 @@ ns.Config = {
       ["Bar 5 3"] = false,              -- no mana
       ["Bar 5 4"] = Best("agiscroll"),
       ["Ctrl+1"] = "Pick Lock",
+      ["Ctrl+3"] = "Evasion",         -- 5 min cooldown, so behind Ctrl
+      ["Ctrl+4"] = "Vanish",          -- level 22; 5 min cooldown, so behind Ctrl
     },
     stealth = {
       ["§"] = "Stealth",
       ["1"] = "Ambush",               -- level 18; the opener, needs a dagger in the main hand
       ["2"] = "Garrote",              -- level 14
       ["4"] = "Pick Pocket",
-      ["Q"] = "Evasion",
+      ["Q"] = Empty(),                -- Evasion moved to Ctrl+3
       ["E"] = "Kick",
       ["R"] = BEST_BOMB,
       ["F"] = "Sap",
@@ -410,7 +413,7 @@ ns.Config = {
       ["4"] = "Rejuvenation",
       ["5"] = "Regrowth",             -- 12
       ["E"] = "Entangling Roots",     -- 8
-      ["R"] = "Innervate",            -- 40
+      ["Ctrl+1"] = "Innervate",       -- 40; 6 min cooldown, so behind Ctrl
       ["F"] = "Hibernate",            -- 18
       ["T"] = "Faerie Fire",          -- 18; pulls from range in every form
       ["G"] = "Nature's Grasp",       -- 10
@@ -428,6 +431,7 @@ ns.Config = {
       ["F4"] = "Travel Form",     -- 30; gathers herbs without leaving form
       ["Ctrl+5"] = "Revive",          -- 12
       ["Ctrl+2"] = Best("mana"),        -- mana potion; shares the cooldown with Shift+Q
+      ["Ctrl+3"] = "Frenzied Regeneration", -- 36; bear only; 3 min cooldown, so behind Ctrl
       ["Shift+Z"] = BEST_DRINK,
       ["Shift+X"] = BEST_FOOD,
       ["Ctrl+Q"] = BEST_BANDAGE,
@@ -450,7 +454,7 @@ ns.Config = {
       ["R"] = "Swipe",                -- 16
       ["F"] = "Growl",
       ["T"] = "Faerie Fire",
-      ["G"] = "Frenzied Regeneration", -- 36
+      -- Frenzied Regeneration (36) is on Ctrl+3: long cooldown
     },
     cat = {
       ["§"] = "Prowl",

@@ -113,7 +113,7 @@ return {
       ["Shift+2"] = { "Death Mark (talent, about level 40)", "Death Mark" },
       ["Shift+F"] = { "Kidney Shot (level 30)", "Kidney Shot" },
       ["Ctrl+2"] = "Blind (level 34)",
-      ["X"] = { "Preparation (talent, level 30)", "Preparation" },
+      ["Ctrl+5"] = { "Preparation (talent, level 30)", "Preparation" },
     },
     ["meagor-stealth"] = {
       ["3"] = "Cheap Shot (level 26)",
@@ -143,10 +143,11 @@ return {
   -- Colour category for a key, per view, where the usual one for that key
   -- doesn't fit (for example stances on Ctrl keys).
   categories = {
-    meagor = { ["Ctrl+2"] = "util" },
+    meagor = { ["Ctrl+2"] = "util", ["Ctrl+3"] = "def", ["Ctrl+4"] = "def", ["Ctrl+5"] = "big" },
+    galdorin = { ["Ctrl+3"] = "def" },
     leorn = { ["Ctrl+2"] = "def", ["Shift+R"] = "aoe" },
     theorin = { ["Ctrl+2"] = "def", ["Ctrl+1"] = "def", ["Ctrl+3"] = "def" },
-    drealltar = { ["Ctrl+2"] = "def" },
+    drealltar = { ["Ctrl+2"] = "def", ["Ctrl+1"] = "big", ["Ctrl+3"] = "def" },
     thorim = { F1 = "rare", F2 = "rare", F3 = "rare", F4 = "rare", ["Ctrl+2"] = "def" },
   },
 
@@ -223,7 +224,7 @@ return {
     ["drealltar-bear"] = "Bear Form (10), laid out like Galdorin's tanking keys: Demoralizing Roar on Q, Bash on the interrupt key E, Swipe on R, Growl on F.",
     galdorin = "Tank layout, used in Defensive Stance. F1 (Arms) and F2 (Tank) switch stance and equipment set, and F3 is kept for Berserker Stance; see the Battle Stance view for the arms bar. Mocking Blow stays in the spellbook: it only works in Battle Stance, and he tanks in Defensive Stance.",
     ["galdorin-battle"] = "Arms in Battle Stance with the two-hander. Only the main bar keys § 1–5 Q E R F T G change with the stance; Shift, Z, X and Ctrl keys stay as on the tank layout.",
-    meagor = "Planned for the Subtlety Ambush build (Warcraft Tavern's rogue leveling guide): open with Ambush from stealth, build with Hemorrhage from 30, Ghostly Strike on cooldown for extra Ambushes. Dashed keys are kept free for what comes later. Finishers sit on 3 and 4 with their Shift partners (Rupture, Expose Armor); Kidney Shot, a stun finisher, goes on Shift + F at 30. Death Mark, the last Subtlety talent (about level 40), goes on Shift + 2 for burst in combat with Slice and Dice; Preparation, used before a fight, goes on X. Racials: Escape Artist on Shift + 1, Eureka! on Shift + R. Stealth switches to the stealth bar automatically; see the stealth view.",
+    meagor = "Planned for the Subtlety Ambush build (Warcraft Tavern's rogue leveling guide): open with Ambush from stealth, build with Hemorrhage from 30, Ghostly Strike on cooldown for extra Ambushes. Dashed keys are kept free for what comes later. Finishers sit on 3 and 4 with their Shift partners (Rupture, Expose Armor); Kidney Shot, a stun finisher, goes on Shift + F at 30. Death Mark, the last Subtlety talent (about level 40), goes on Shift + 2 for burst in combat with Slice and Dice; Preparation, used before a fight, goes on Ctrl + 5. Long cooldowns sit behind Ctrl: Evasion on Ctrl + 3, Vanish on Ctrl + 4. Racials: Escape Artist on Shift + 1, Eureka! on Shift + R. Stealth switches to the stealth bar automatically; see the stealth view.",
     ["meagor-stealth"] = "In stealth, the stealth bar replaces the main bar keys § 1–5 Q E R F T G. Shift and Ctrl keys stay as on the normal bar.",
     leorn = "Arcane mage, planned to level 40, with 1–4 kept for arcane spells. Dashed keys are kept free for what comes later. Drink and food on Shift + Z and Shift + X and bandages on Ctrl + Q are the best in the bags at /kb apply; run it again after conjuring a better rank. Amplify and Dampen Magic (group buffs, used situationally) sit on Z and X; Arcane Intellect on Ctrl + 1; the armors on F1 and F2 (Mage Armor, 34), one at a time like stances. Area spells on R (Arcane Explosion) and Shift + R (Flamestrike); teleports and portals stay in the spellbook.",
     thorim = "Damage first while levelling, up to level 20. The layout is reworked at 20, when Call of the Elements and the other totem spells arrive. Stoneform (dwarf racial) gets a key then too. Cure Poison (16) and Tremor Totem (18) are placed by /kb apply once learned.",
