@@ -116,7 +116,6 @@ return {
       ["Ctrl+5"] = { "Preparation (talent, level 30)", "Preparation" },
     },
     ["meagor-stealth"] = {
-      ["3"] = "Cheap Shot (level 26)",
     },
     leorn = {
       ["F2"] = { "Mage Armor (level 34)", "Mage Armor" },

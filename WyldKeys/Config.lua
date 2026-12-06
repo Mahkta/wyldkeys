@@ -224,6 +224,7 @@ ns.Config = {
       ["§"] = "Stealth",
       ["1"] = "Ambush",               -- level 18; the opener, needs a dagger in the main hand
       ["2"] = "Garrote",              -- level 14
+      ["3"] = "Cheap Shot",           -- level 26
       ["4"] = "Pick Pocket",
       ["Q"] = Empty(),                -- Evasion moved to Ctrl+3
       ["E"] = "Kick",

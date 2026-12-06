@@ -66,6 +66,7 @@
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, §: Stealth
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, 1: Ambush
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, 2: Garrote
+|cff66ccffWyldKeys:|r   Stance/stealth bar 1, 3: Cheap Shot
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, 4: Pick Pocket
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, E: Kick
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, R: best bomb in your bags (Large Copper Bomb)
@@ -132,10 +133,11 @@
 [mock]   /use Coarse Sharpening Stone
 [mock]   /use [mod:shift] 17; 16
 |cff66ccffWyldKeys:|r Macro WK Stone created.
-|cff66ccffWyldKeys:|r Abilities placed: 28 of 53.
+|cff66ccffWyldKeys:|r Abilities placed: 28 of 54.
 |cff66ccffWyldKeys:|r |cffffcc00Not learned yet or not found:|r Ghostly Strike (Main bar, F, emptied until then)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned yet or not found:|r Ambush (Stance/stealth bar 1, 1, emptied until then)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned yet or not found:|r Garrote (Stance/stealth bar 1, 2, emptied until then)
+|cff66ccffWyldKeys:|r |cffffcc00Not learned yet or not found:|r Cheap Shot (Stance/stealth bar 1, 3, emptied until then)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned yet or not found:|r Distract (Stance/stealth bar 1, G, emptied until then)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned yet or not found:|r Escape Artist (Action Bar 2, Shift+1, emptied until then)
 |cff66ccffWyldKeys:|r |cffffcc00Not learned yet or not found:|r Rupture (Action Bar 2, Shift+3, emptied until then)
@@ -217,6 +219,7 @@
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, §: Stealth
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, 1: Ambush
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, 2: Garrote
+|cff66ccffWyldKeys:|r   Stance/stealth bar 1, 3: Cheap Shot
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, 4: Pick Pocket
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, E: Kick
 |cff66ccffWyldKeys:|r   Stance/stealth bar 1, R: best bomb in your bags (Large Copper Bomb)
