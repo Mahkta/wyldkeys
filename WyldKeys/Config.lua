@@ -181,10 +181,8 @@ ns.Config = {
   ["Meagor"] = {
     keys = {
       ["§"] = "Stealth",
-      -- Ghostly Strike lets the next Ambush or Garrote within 7 sec skip Stealth, so out of
-      -- stealth 1 and 2 try those first: the same keys as on the stealth bar.
-      ["1"] = Macro("WK Ambush", "Ambush / Sinister Strike"),
-      ["2"] = Macro("WK Garrote", "Garrote / Backstab"),
+      ["1"] = "Sinister Strike",
+      ["2"] = "Backstab",
       ["3"] = "Eviscerate",
       ["4"] = "Slice and Dice",
       ["5"] = "Gouge",
@@ -237,17 +235,6 @@ ns.Config = {
     },
     macros = {
       ["WK Pull"] = PULL_MACRO,
-      -- A /cast that cannot be used (no Stealth, no Ghostly Strike) fails and the next line runs.
-      ["WK Ambush"] = [[
-#showtooltip
-/cast Ambush
-/cast Sinister Strike
-]],
-      ["WK Garrote"] = [[
-#showtooltip
-/cast Garrote
-/cast Backstab
-]],
       -- {best:...} is the best such item in the bags at /kb apply; run it again after buying better ones.
       ["WK Stone"] = [[
 #showtooltip
