@@ -53,6 +53,8 @@ return {
     ["Bloodrage"] = "Blood\194\173rage",
     ["Sinister Strike"] = "Sin. Strike",
     ["Backstab"] = "Back\194\173stab",
+    ["Ambush / Sinister Strike"] = "Ambush / Sin. Strike",
+    ["Garrote / Backstab"] = "Garrote / Back\194\173stab",
     ["Eviscerate"] = "Evis\194\173cerate",
     ["Slice and Dice"] = "Slice & Dice",
     ["Lightning Bolt"] = "L. Bolt",
@@ -142,7 +144,7 @@ return {
   -- Colour category for a key, per view, where the usual one for that key
   -- doesn't fit (for example stances on Ctrl keys).
   categories = {
-    meagor = { ["Ctrl+2"] = "util", ["Ctrl+3"] = "def", ["Ctrl+4"] = "def", ["Ctrl+5"] = "big" },
+    meagor = { ["Ctrl+2"] = "util", ["Ctrl+3"] = "def", ["Ctrl+4"] = "def", ["Ctrl+5"] = "big", F = "core" },
     galdorin = { ["Ctrl+3"] = "def" },
     ["galdorin-battle"] = { G = "util" },
     leorn = { ["Ctrl+2"] = "def", ["Shift+R"] = "aoe" },
@@ -195,7 +197,9 @@ return {
     },
     galdorin = { ["Shift+4"] = "Execute in Battle and Berserker Stance; Shield Wall (level 28) in Defensive Stance." },
     meagor = {
-      ["1"] = "Hemorrhage (talent, level 30) replaces Sinister Strike here as the combo point builder.",
+      ["1"] = "Ambush when Ghostly Strike allows it (7 sec), otherwise Sinister Strike. Hemorrhage (talent, 30) will replace Sinister Strike in this macro.",
+      ["2"] = "Garrote when Ghostly Strike allows it (7 sec), otherwise Backstab. Both need you behind the target.",
+      ["F"] = "Ghostly Strike: then 1 for Ambush or 2 for Garrote within 7 sec, without Stealth.",
       ["Shift+E"] = "Shank gives energy and an extra combo point; use it on cooldown.",
       ["Shift+5"] = "Premeditation: two combo points on the target, in or out of stealth. Spend them within 10 seconds.",
       ["Shift+1"] = "Escape Artist: gnome racial, frees you from roots and snares. Next to Sprint on Shift + §.",
@@ -224,7 +228,7 @@ return {
     ["drealltar-bear"] = "Bear Form (10), laid out like Galdorin's tanking keys: Demoralizing Roar on Q, Bash on the interrupt key E, Swipe on R, Growl on F.",
     galdorin = "Tank layout, used in Defensive Stance. F1 (Arms) and F2 (Tank) switch stance and equipment set, and F3 is kept for Berserker Stance; see the Battle Stance view for the arms bar. Retaliation (Battle Stance only) sits behind Ctrl on Ctrl + 3 for its long cooldown. Mocking Blow, a taunt for when things go wrong in a group, is on G in Battle Stance: an exception to the cooldown rule, since G is easy to reach but seldom hit by mistake.",
     ["galdorin-battle"] = "Arms in Battle Stance with the two-hander. Only the main bar keys § 1–5 Q E R F T G change with the stance; Shift, Z, X and Ctrl keys stay as on the tank layout.",
-    meagor = "Planned for the Subtlety Ambush build (Warcraft Tavern's rogue leveling guide): open with Ambush from stealth, build with Hemorrhage from 30, Ghostly Strike on cooldown for extra Ambushes. Dashed keys are kept free for what comes later. Finishers sit on 3 and 4 with their Shift partners (Rupture, Expose Armor); Kidney Shot, a stun finisher, goes on Shift + F at 30. Death Mark, the last Subtlety talent (about level 40), goes on Shift + 2 for burst in combat with Slice and Dice; Preparation, used before a fight, goes on Ctrl + 5. Long cooldowns sit behind Ctrl: Evasion on Ctrl + 3, Vanish on Ctrl + 4. Racials: Escape Artist on Shift + 1, Eureka! on Shift + R. Stealth switches to the stealth bar automatically; see the stealth view.",
+    meagor = "Planned for the Subtlety Ambush build (Warcraft Tavern's rogue leveling guide): open with Ambush from stealth, build with Hemorrhage from 30, Ghostly Strike (F) lets the next Ambush or Garrote skip Stealth, so 1 and 2 out of stealth try Ambush and Garrote first and fall back to Sinister Strike and Backstab: the same keys as in stealth. Dashed keys are kept free for what comes later. Finishers sit on 3 and 4 with their Shift partners (Rupture, Expose Armor); Kidney Shot, a stun finisher, goes on Shift + F at 30. Death Mark, the last Subtlety talent (about level 40), goes on Shift + 2 for burst in combat with Slice and Dice; Preparation, used before a fight, goes on Ctrl + 5. Long cooldowns sit behind Ctrl: Evasion on Ctrl + 3, Vanish on Ctrl + 4. Racials: Escape Artist on Shift + 1, Eureka! on Shift + R. Stealth switches to the stealth bar automatically; see the stealth view.",
     ["meagor-stealth"] = "In stealth, the stealth bar replaces the main bar keys § 1–5 Q E R F T G. Shift and Ctrl keys stay as on the normal bar.",
     leorn = "Arcane mage, planned to level 40, with 1–4 kept for arcane spells. Dashed keys are kept free for what comes later. Drink and food on Shift + Z and Shift + X and bandages on Ctrl + Q are the best in the bags at /kb apply; run it again after conjuring a better rank. Amplify and Dampen Magic (group buffs, used situationally) sit on Z and X; Arcane Intellect on Ctrl + 1; the armors on F1 and F2 (Mage Armor, 34), one at a time like stances. Area spells on R (Arcane Explosion) and Shift + R (Flamestrike); teleports and portals stay in the spellbook.",
     thorim = "Damage first while levelling, up to level 20. The layout is reworked at 20, when Call of the Elements and the other totem spells arrive. Stoneform (dwarf racial) gets a key then too. Cure Poison (16) and Tremor Totem (18) are placed by /kb apply once learned.",
