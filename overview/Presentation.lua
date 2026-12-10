@@ -67,6 +67,19 @@ return {
     ["Rockbiter Weapon"] = "Rock\194\173biter",
     ["Flametongue Weapon"] = "Flame\194\173tongue",
     ["Ancestral Spirit"] = "Ances\194\173tral",
+    ["Lesser Healing Wave"] = "Lesser Heal",
+    ["Call of the Elements or Searing Totem"] = "Elements",
+    ["Call of the Elements"] = "Elements",
+    ["Call of the Ancestors"] = "Ances\194\173tors",
+    ["Call of the Spirits"] = "Spirits",
+    ["Searing Totem"] = "Searing",
+    ["Magma Totem"] = "Magma",
+    ["Tremor Totem"] = "Tremor",
+    ["Totemic Recall"] = "Recall",
+    ["Windfury Weapon or Flametongue Weapon"] = "Wind\194\173fury",
+    ["Rage of the Farseer"] = "Farseer",
+    ["Stormstrike"] = "Storm\194\173strike",
+    ["Chain Lightning"] = "Chain Light\194\173ning",
     ["Engineering bomb (best in bags)"] = "Bomb",
     ["Healing potion (best in bags)"] = "Potion",
     ["Explosive Rocket"] = "Rocket",
@@ -135,10 +148,6 @@ return {
       ["Shift+E"] = { "Presence of Mind (Arcane talent, level 30)", "PoM" },
       ["Shift+F"] = { "Evocation (level 20)", "Evo\194\173cation" },
     },
-    thorim = {
-      ["§"] = "Ghost Wolf (level 20)",
-      ["G"] = { "a defensive", "Defen\194\173sive" },
-    },
   },
 
   -- Colour category for a key, per view, where the usual one for that key
@@ -151,13 +160,31 @@ return {
     leorn = { ["Ctrl+2"] = "def", ["Shift+R"] = "aoe" },
     theorin = { ["Ctrl+2"] = "def", ["Ctrl+1"] = "def", ["Ctrl+3"] = "def" },
     drealltar = { ["Ctrl+2"] = "def", ["Ctrl+1"] = "big", ["Ctrl+3"] = "def" },
-    thorim = { F1 = "rare", F2 = "rare", F3 = "rare", F4 = "rare", ["Ctrl+2"] = "def" },
+    thorim = { F1 = "rare", F2 = "rare", F3 = "rare", F4 = "rare", ["Ctrl+2"] = "def", ["Ctrl+1"] = "big", ["Ctrl+3"] = "alt", ["Ctrl+4"] = "alt", ["Shift+5"] = "util", ["Shift+3"] = "def", G = "core", ["Shift+E"] = "rare", ["Shift+F"] = "util", ["Shift+R"] = "aoe", ["Shift+2"] = "aoe" },
   },
 
   -- An extra line in the key's details, per view.
   hints = {
     thorim = {
       ["Ctrl+2"] = "Mana potion, the best in the bags at /kb apply. Shares its cooldown with the healing potion on Shift + Q.",
+      ["Q"] = "Call of the Elements (20) places your damage set of four totems at once; you choose the set in the game. Until 20, Searing Totem.",
+      ["G"] = "Searing Totem: puts the fire totem back when it runs out or the fight moves. Fire Nova (R) explodes from it.",
+      ["1"] = "Stormstrike (Enhancement talent, 25): on cooldown, every 8 seconds.",
+      ["2"] = "Lightning Bolt: cast at 5 stacks of Maelstrom Weapon, when it is instant. Also on T for the pull.",
+      ["E"] = "Earth Shock: interrupts a cast, and holds threat when tanking. E interrupts on every character.",
+      ["F"] = "Frost Shock (20): slows a target that runs or that you kite.",
+      ["4"] = "Healing Wave: the normal heal. Heals sit on 4 and 5 like Theorin's.",
+      ["5"] = "Lesser Healing Wave (20): the fast heal, for emergencies.",
+      ["Shift+4"] = "Chain Heal (40): heals three grouped players.",
+      ["Shift+5"] = "Cure Poison (16). Cure Disease (22) is a click button on Action Bar 5.",
+      ["Shift+3"] = "Stoneclaw Totem: draws nearby mobs off you or a friend, for a moment.",
+      ["Shift+§"] = "Totemic Recall (20): picks your totems up and gives some mana back, before you move on. Ghost Wolf is on §.",
+      ["Z"] = "The damage imbue: Flametongue Weapon, Windfury Weapon from 30.",
+      ["X"] = "Rockbiter Weapon: the tank imbue.",
+      ["Ctrl+1"] = "Rage of the Farseer (Enhancement talent, 40): faster attacks for a while. 3-minute cooldown, so behind Ctrl.",
+      ["Ctrl+3"] = "Call of the Ancestors (30): your second totem set, for healing.",
+      ["Ctrl+4"] = "Call of the Spirits (40): your third totem set, for tanking.",
+      ["Shift+Space"] = "Stoneform: dwarf racial, removes poison and bleeds and adds armor. 2-minute cooldown.",
     },
     theorin = {
       ["Ctrl+2"] = "Mana potion, the best in the bags at /kb apply. Shares its cooldown with the healing potion on Shift + Q.",
@@ -235,7 +262,7 @@ return {
     meagor = "Planned for the Subtlety Ambush build (Warcraft Tavern's rogue leveling guide): open with Ambush from stealth, build with Hemorrhage from 30, Ghostly Strike (F) lets the next Ambush or Garrote skip Stealth,: Ambush on Q and Garrote on 1, the same keys in and out of stealth; Sinister Strike on 2, Backstab on G. Dashed keys are kept free for what comes later. Finishers sit on 3 and 4 with their Shift partners (Rupture, Expose Armor); Kidney Shot, a stun finisher, goes on Shift + F at 30. Death Mark, the last Subtlety talent (about level 40), goes on Shift + 2 for burst in combat with Slice and Dice; Preparation, used before a fight, goes on Ctrl + 5. Long cooldowns sit behind Ctrl: Evasion on Ctrl + 3, Vanish on Ctrl + 4. Racials: Escape Artist on Shift + 1, Eureka! on Shift + R. Stealth switches to the stealth bar automatically; see the stealth view.",
     ["meagor-stealth"] = "In stealth, the stealth bar replaces the main bar keys § 1–5 Q E R F T G. Shift and Ctrl keys stay as on the normal bar.",
     leorn = "Arcane mage, planned to level 40, with 1–4 kept for arcane spells. Dashed keys are kept free for what comes later. Drink and food on Shift + Z and Shift + X and bandages on Ctrl + Q are the best in the bags at /kb apply; run it again after conjuring a better rank. Amplify and Dampen Magic (group buffs, used situationally) sit on Z and X; Arcane Intellect on Ctrl + 1; the armors on F1 and F2 (Mage Armor, 34), one at a time like stances. Area spells on R (Arcane Explosion) and Shift + R (Flamestrike); teleports and portals stay in the spellbook.",
-    thorim = "Damage first while levelling, up to level 20. The layout is reworked at 20, when Call of the Elements and the other totem spells arrive. Stoneform (dwarf racial) gets a key then too. Cure Poison (16) and Tremor Totem (18) are placed by /kb apply once learned.",
+    thorim = "Enhancement shaman, damage first, with room to heal or tank now and then; planned to level 60 from Warcraft Tavern's WoW Forever shaman leveling guide. Dashed keys are abilities not reached yet; /kb apply places them once learned. Damage: Stormstrike on 1, Lightning Bolt on 2 (and T to pull), Flame Shock on 3, Earth Shock on E, Frost Shock on F, Fire Nova on R and Magma Totem on Shift + R. Heals on 4 and 5 with Chain Heal and Cure Poison on Shift + 4 and Shift + 5; F1–F4 target yourself and the party. Totems: the three Calls each place a set of four totems you choose in the game (Elements on Q for damage, Ancestors on Ctrl + 3 for healing, Spirits on Ctrl + 4 for tanking), Searing Totem on G refreshes the fire totem, Totemic Recall on Shift + §. Imbues on Z (damage) and X (Rockbiter, for tanking). Clicked, without keys: Earthbind and Tremor Totem on Action Bar 3, Cure Disease and Astral Recall on Action Bar 5; the rest of the totems stay in the spellbook. At 40, dual specialization could add a Restoration spec; the keys can then follow the spec.",
   },
 
   -- View titles for stance and stealth bars.
@@ -244,8 +271,14 @@ return {
 
   -- Each character's level, and the level (or a note) at which an ability in
   -- Config.lua arrives. Keys for abilities above the level are drawn dashed.
-  level = { drealltar = 14, theorin = 14 },
+  level = { drealltar = 14, theorin = 14, thorim = 14 },
   learnedAt = {
+    thorim = {
+      ["Cure Poison"] = 16, ["Tremor Totem"] = 18, ["Ghost Wolf"] = 20, ["Lesser Healing Wave"] = 20,
+      ["Frost Shock"] = 20, ["Totemic Recall"] = 20, ["Cure Disease"] = 22, Stormstrike = 25,
+      ["Magma Totem"] = 26, ["Call of the Ancestors"] = 30, ["Astral Recall"] = 30,
+      ["Chain Lightning"] = 32, ["Chain Heal"] = 40, ["Call of the Spirits"] = 40, ["Rage of the Farseer"] = 40,
+    },
     theorin = {
       ["Redemption"] = 12, ["Blessing of Wisdom"] = 14, ["Retribution Aura"] = 16,
       ["Blessing of Freedom"] = 18, ["Blessing of Kings"] = 20, Consecration = 20, Exorcism = 20,

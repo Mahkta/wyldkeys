@@ -255,32 +255,49 @@ ns.Config = {
   },
 
   ["Thorim"] = {
-    -- Damage first while levelling, up to level 20. Reworked at 20, when the
-    -- totem spells (Call of the Elements and others) arrive.
+    -- Enhancement shaman, damage first, with room to heal or tank now and then.
+    -- Planned to 60 from Warcraft Tavern's WoW Forever shaman leveling guide.
+    -- Heals on 4 and 5 with their Shift partners; each Call places its own set
+    -- of four totems, chosen in the game: Elements for damage, Ancestors for
+    -- healing, Spirits for tanking.
     keys = {
-      ["1"] = "Lightning Bolt",
-      ["2"] = "Flame Shock",
-      ["3"] = "Healing Wave",
-      ["4"] = "Searing Totem",
-      ["5"] = "Strength of Earth Totem",
-      ["Q"] = "Stoneclaw Totem",
-      ["E"] = "Earth Shock",
+      ["§"] = "Ghost Wolf",            -- 20
+      ["1"] = "Stormstrike",           -- 25, Enhancement talent; on cooldown
+      ["2"] = "Lightning Bolt",        -- Maelstrom Weapon: cast at 5 stacks
+      ["3"] = "Flame Shock",
+      ["4"] = "Healing Wave",
+      ["5"] = "Lesser Healing Wave",   -- 20
+      ["Q"] = First("Call of the Elements", "Searing Totem"), -- the damage totem set from 20
+      ["E"] = "Earth Shock",           -- the interrupt
       ["R"] = "Fire Nova",
-      ["F"] = "Purge",
-      ["T"] = "Lightning Bolt",
-      ["Shift+1"] = "Stoneskin Totem",
-      ["Shift+2"] = "Earthbind Totem",
+      ["F"] = "Frost Shock",           -- 20
+      ["T"] = "Lightning Bolt",        -- the ranged pull
+      ["G"] = "Searing Totem",         -- refresh the fire totem
+      ["Shift+1"] = "Strength of Earth Totem",
+      ["Shift+2"] = "Chain Lightning", -- 32
+      ["Shift+3"] = "Stoneclaw Totem", -- draws mobs off you or a friend
+      ["Shift+4"] = "Chain Heal",      -- 40
+      ["Shift+5"] = "Cure Poison",     -- 16
       ["Shift+Q"] = BEST_POTION,
       ["Shift+E"] = "Lightning Shield",
-      ["Shift+F"] = "Cure Poison",     -- level 16; run /kb apply again when learned
-      ["Shift+§"] = "Tremor Totem",    -- level 18; run /kb apply again when learned
-      ["Z"] = "Rockbiter Weapon",
-      ["X"] = "Flametongue Weapon",
+      ["Shift+R"] = "Magma Totem",     -- 26
+      ["Shift+F"] = "Purge",
+      ["Shift+§"] = "Totemic Recall",  -- 20; pick the totems up before moving on
+      ["Z"] = First("Windfury Weapon", "Flametongue Weapon"), -- the damage imbue; Windfury at 30
+      ["X"] = "Rockbiter Weapon",      -- the tank imbue
+      ["Ctrl+1"] = "Rage of the Farseer", -- 40, Enhancement talent; 3 min cooldown
+      ["Ctrl+2"] = Best("mana"),       -- mana potion; shares the cooldown with Shift+Q
+      ["Ctrl+3"] = "Call of the Ancestors", -- 30; the healing totem set
+      ["Ctrl+4"] = "Call of the Spirits",   -- 40; the tank totem set
+      ["Ctrl+5"] = "Ancestral Spirit",
       ["Shift+Z"] = BEST_DRINK,
       ["Shift+X"] = BEST_FOOD,
       ["Ctrl+Q"] = BEST_BANDAGE,
+      ["Shift+Space"] = "Stoneform",   -- dwarf racial, 2 min cooldown
       -- Bars without keys (shared slots in Layout.lua)
       ["Click 1"] = COAT,
+      ["Click 2"] = "Earthbind Totem",
+      ["Click 3"] = "Tremor Totem",    -- 18
       -- F1-F4 keep the game's targeting, for healing: yourself, party 1-3
       ["F1"] = Macro("WK Target Me", "Target yourself"),
       ["F2"] = Macro("WK Party 1", "Target party member 1"),
@@ -291,8 +308,8 @@ ns.Config = {
       ["Bar 4 4"] = "Find Treasure",
       ["Bar 5 1"] = Best("intelixir"),
       ["Bar 5 4"] = Best("intscroll"),
-      ["Ctrl+1"] = "Ancestral Spirit",
-      ["Ctrl+2"] = Best("mana"),        -- mana potion; shares the cooldown with Shift+Q
+      ["Bar 5 7"] = "Cure Disease",    -- 22
+      ["Bar 5 8"] = "Astral Recall",   -- 30; a second Hearthstone, 15 min cooldown
     },
     macros = {
       ["WK Coat"] = COAT_MACRO,
