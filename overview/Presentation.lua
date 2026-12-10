@@ -115,7 +115,7 @@ return {
       ["Shift+2"] = { "Death Mark (talent, about level 40)", "Death Mark" },
       ["Shift+F"] = { "Kidney Shot (level 30)", "Kidney Shot" },
       ["Ctrl+2"] = "Blind (level 34)",
-      ["Ctrl+5"] = { "Preparation (talent, level 30)", "Preparation" },
+      ["Ctrl+5"] = { "Preparation (talent, level 30): resets your cooldowns, Shank included", "Preparation" },
     },
     ["meagor-stealth"] = {
     },
@@ -225,7 +225,7 @@ return {
 
   -- A note under each view.
   notes = {
-    theorin = "Retribution paladin with a two-handed weapon, planned to level 60 from Warcraft Tavern's WoW Forever paladin leveling guide. Dashed keys are abilities not reached yet; /kb apply places them once learned. The loop: seal before the pull, Judgement while running in, Holy Strike, both on cooldown, refresh the seal. Seals: Righteousness on Shift + 2 (Seal of Command on 2 from about 20), Crusader on 3, Fury on Shift + 3, heals on 4 and 5, auras on F1–F3 and Righteous Fury on F4, blessings on Z and X; Clicked in a pinch, without keys: Blessing of Kings (20) and Turn Undead on Action Bar 3, Seal of Light (30) and Blessing of Sacrifice (46) on Action Bar 5; they get keys if used more. Note: his 2 talent points are in Protection (Redoubt, which needs a shield).",
+    theorin = "Retribution paladin with a two-handed weapon, planned to level 60 from Warcraft Tavern's WoW Forever paladin leveling guide. Dashed keys are abilities not reached yet; /kb apply places them once learned. The loop: seal before the pull, Judgement while running in, Holy Strike, both on cooldown, refresh the seal. Seals: Righteousness on Shift + 2 (Seal of Command on 2 from about 20), Crusader on 3, Fury on Shift + 3, heals on 4 and 5, auras on F1–F3 and Righteous Fury on F4, blessings on Z and X; Clicked in a pinch, without keys: Blessing of Kings (20) and Turn Undead on Action Bar 3, Seal of Light (30) and Blessing of Sacrifice (46) on Action Bar 5; they get keys if used more. Note: his talent points are Deflection 3 (Retribution) and Redoubt 2 (Protection, works only with a shield).",
     drealltar = "Feral druid focused on gathering (Herbalism, with Alchemy), planned to level 40 from Warcraft Tavern's druid leveling guide. Dashed keys are abilities not reached yet; /kb apply places them once learned. Forms sit on F1–F4 in the game's own form order. Travel Form (30) and Aquatic Form (16) keep this caster bar, so roots, Shadowmeld and heals work while gathering; Dash (Shift + §) and Prowl get you to nodes past mobs. Buffs on Z and X; drink and food on Shift + Z and Shift + X.",
     ["drealltar-cat"] = "Cat Form (20): build with Claw, or Shred from behind; Rake and Rip bleed, Ferocious Bite finishes. Prowl on § switches to the prowl bar.",
     ["drealltar-prowl"] = "While prowling, this bar replaces the cat bar. Shift and Ctrl keys stay as on the normal bar.",
@@ -244,7 +244,7 @@ return {
 
   -- Each character's level, and the level (or a note) at which an ability in
   -- Config.lua arrives. Keys for abilities above the level are drawn dashed.
-  level = { drealltar = 8, theorin = 11 },
+  level = { drealltar = 14, theorin = 14 },
   learnedAt = {
     theorin = {
       ["Redemption"] = 12, ["Blessing of Wisdom"] = 14, ["Retribution Aura"] = 16,
